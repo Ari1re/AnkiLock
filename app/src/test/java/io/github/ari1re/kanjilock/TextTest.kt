@@ -35,8 +35,8 @@ class TextTest {
         val t = Furigana.tokens("私[わたし]は 日本語[にほんご]を 勉強[べんきょう]する。")
         assertEquals(
             listOf(
-                Token("私", "watashi"), Token("は", "wa"), Token("日本語", "nihongo"), Token("を", "o"),
-                Token("勉強", "benkyou"), Token("する", "suru"), Token("。", ""),
+                Token("私", "watashi", "わたし"), Token("は", "wa"), Token("日本語", "nihongo", "にほんご"), Token("を", "o"),
+                Token("勉強", "benkyou", "べんきょう"), Token("する", "suru"), Token("。", ""),
             ),
             t,
         )
