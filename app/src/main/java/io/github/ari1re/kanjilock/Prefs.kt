@@ -4,6 +4,14 @@ import android.content.Context
 
 enum class Source { DICTIONARY, ANKI }
 
+/** What's shown with the example sentence: kana above the kanji, romaji below, or both. */
+enum class ReadingMode(val label: String) {
+    FURIGANA("Furigana"), ROMAJI("Romaji"), BOTH("Both");
+
+    val furigana get() = this != ROMAJI
+    val romaji get() = this != FURIGANA
+}
+
 class Prefs(ctx: Context) {
     private val sp = ctx.applicationContext.getSharedPreferences("kanjilock", Context.MODE_PRIVATE)
 
@@ -35,6 +43,10 @@ class Prefs(ctx: Context) {
     var romajiAll: Boolean
         get() = sp.getBoolean("romajiAll", false)
         set(v) = sp.edit().putBoolean("romajiAll", v).apply()
+
+    var readingMode: ReadingMode
+        get() = ReadingMode.entries.firstOrNull { it.name == sp.getString("readingMode", null) } ?: ReadingMode.BOTH
+        set(v) = sp.edit().putString("readingMode", v.name).apply()
 
     var lockNotification: Boolean
         get() = sp.getBoolean("lockNotif", true)

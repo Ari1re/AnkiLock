@@ -1,8 +1,37 @@
 package io.github.ari1re.kanjilock
 
-/** One piece of an example sentence: the Japanese surface text and the romaji shown under it ("" = none). */
-data class Token(val surface: String, val romaji: String) {
+/**
+ * One piece of an example sentence: the Japanese surface text, the romaji shown under it ("" = none)
+ * and its kana reading ("" = unknown / not needed) used for furigana above the kanji.
+ */
+data class Token(val surface: String, val romaji: String, val kana: String = "") {
     val hasKanji: Boolean get() = surface.any(::isKanji)
+
+    /** Surface split so each kanji run carries only its own reading: 行きます → [行/い, きます/""]. */
+    val ruby: List<Pair<String, String>> by lazy { Ruby.align(surface, kana) }
+}
+
+object Ruby {
+    private val alt = mapOf('は' to "[はわ]", 'を' to "[をお]", 'へ' to "[へえ]")
+
+    private fun hira(s: String) = buildString { for (c in s) append(if (c in '\u30A1'..'\u30F6') c - 0x60 else c) }
+
+    fun align(surface: String, kana: String): List<Pair<String, String>> {
+        if (kana.isBlank() || surface.none(::isKanji)) return listOf(surface to "")
+        val runs = mutableListOf<String>()
+        val cur = StringBuilder()
+        for (c in surface) {
+            if (cur.isNotEmpty() && isKanji(cur.last()) != isKanji(c)) { runs += cur.toString(); cur.clear() }
+            cur.append(c)
+        }
+        if (cur.isNotEmpty()) runs += cur.toString()
+        val pattern = runs.joinToString("") { run ->
+            if (isKanji(run[0])) "(.+?)" else hira(run).map { c -> alt[c] ?: Regex.escape(c.toString()) }.joinToString("")
+        }
+        val m = Regex(pattern).matchEntire(hira(kana.replace(" ", ""))) ?: return listOf(surface to kana)
+        var g = 1
+        return runs.map { run -> if (isKanji(run[0])) run to m.groupValues[g++] else run to "" }
+    }
 }
 
 fun isKanji(c: Char): Boolean = c in '一'..'鿿' || c in '㐀'..'䶿' || c == '々' || c == '〆'
@@ -11,12 +40,13 @@ fun isKana(c: Char): Boolean = c in 'ぁ'..'ゖ' || c in 'ァ'..'ヺ' || c == '�
 
 private const val PUNCT = "。、！？「」『』（）・…〜～!?,.()\"'：:；;【】［］ 　\n"
 
-/** Parses the built-in dictionary's sentence format: `毎日[mainichi] 水[mizu] を[o] 飲みます[nomimasu] 。` */
+/** Parses the built-in dictionary's sentence format: `毎日[mainichi|まいにち] を[o] 飲みます[nomimasu|のみます] 。` */
 object TokenParser {
     private val re = Regex("""([^\s\[\]]+)(?:\[([^\]]*)])?""")
 
     fun parse(s: String): List<Token> = re.findAll(s).map { m ->
-        Token(m.groupValues[1], m.groupValues[2].trim())
+        val inner = m.groupValues[2]
+        Token(m.groupValues[1], inner.substringBefore('|').trim(), inner.substringAfter('|', "").trim())
     }.toList()
 }
 
@@ -126,7 +156,8 @@ object Furigana {
         for (m in ruby.findAll(s)) {
             plainTokens(s.substring(last, m.range.first), out)
             val reading = m.groupValues[2].trim()
-            out += Token(m.groupValues[1], if (reading.all { isKana(it) }) Kana.toRomaji(reading) else "")
+            val kanaReading = reading.all { isKana(it) }
+            out += Token(m.groupValues[1], if (kanaReading) Kana.toRomaji(reading) else "", if (kanaReading) reading else "")
             last = m.range.last + 1
         }
         plainTokens(s.substring(last), out)

@@ -188,6 +188,7 @@ fun SettingsScreen(prefs: Prefs, requestNotifications: () -> Unit, autoInstall: 
     var source by remember { mutableStateOf(prefs.source) }
     var interval by remember { mutableIntStateOf(prefs.intervalMinutes) }
     var romajiAll by remember { mutableStateOf(prefs.romajiAll) }
+    var readingMode by remember { mutableStateOf(prefs.readingMode) }
     var lockOn by remember { mutableStateOf(prefs.lockNotification) }
     var decks by remember { mutableStateOf(AnkiStore.decks(ctx)) }
     var active by remember { mutableStateOf(prefs.ankiActive) }
@@ -234,7 +235,7 @@ fun SettingsScreen(prefs: Prefs, requestNotifications: () -> Unit, autoInstall: 
         ) {
             Text("AnkiLock", style = MaterialTheme.typography.headlineMedium)
 
-            CardPreview(entry, romajiAll, onNext = { entry = Cards.advance(ctx) })
+            CardPreview(entry, readingMode, romajiAll, onNext = { entry = Cards.advance(ctx) })
 
             Section("Cards from") {
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -328,10 +329,22 @@ fun SettingsScreen(prefs: Prefs, requestNotifications: () -> Unit, autoInstall: 
                 }
             }
 
-            Section("Romaji under") {
+            Section("Readings") {
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    FilterChip(selected = !romajiAll, onClick = { romajiAll = false; prefs.romajiAll = false; sync() }, label = { Text("Kanji only") })
-                    FilterChip(selected = romajiAll, onClick = { romajiAll = true; prefs.romajiAll = true; sync() }, label = { Text("Every word") })
+                    ReadingMode.entries.forEach { m ->
+                        FilterChip(
+                            selected = readingMode == m,
+                            onClick = { readingMode = m; prefs.readingMode = m; sync() },
+                            label = { Text(m.label) },
+                        )
+                    }
+                }
+                if (readingMode.romaji) {
+                    Text("Romaji under", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        FilterChip(selected = !romajiAll, onClick = { romajiAll = false; prefs.romajiAll = false; sync() }, label = { Text("Kanji only") })
+                        FilterChip(selected = romajiAll, onClick = { romajiAll = true; prefs.romajiAll = true; sync() }, label = { Text("Every word") })
+                    }
                 }
             }
 
@@ -398,7 +411,7 @@ private fun Section(title: String, content: @Composable () -> Unit) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun CardPreview(entry: Entry, romajiAll: Boolean, onNext: () -> Unit) {
+private fun CardPreview(entry: Entry, mode: ReadingMode, romajiAll: Boolean, onNext: () -> Unit) {
     ElevatedCard(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -425,11 +438,25 @@ private fun CardPreview(entry: Entry, romajiAll: Boolean, onNext: () -> Unit) {
             }
             if (entry.example.isNotEmpty()) {
                 FlowRow(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    val anyFurigana = mode.furigana && entry.example.any { t -> t.ruby.any { it.second.isNotEmpty() } }
                     entry.example.forEach { t ->
-                        val show = t.romaji.isNotEmpty() && (romajiAll || t.hasKanji)
-                        Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(end = 3.dp)) {
-                            Text(t.surface, style = jaStyle(), fontSize = 20.sp)
-                            Text(
+                        val show = mode.romaji && t.romaji.isNotEmpty() && (romajiAll || t.hasKanji)
+                        Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(end = 4.dp)) {
+                            Row {
+                                t.ruby.forEach { (text, furi) ->
+                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                        if (anyFurigana) Text(
+                                            furi.ifEmpty { " " },
+                                            style = jaStyle(),
+                                            fontSize = 10.sp,
+                                            lineHeight = 11.sp,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        )
+                                        Text(text, style = jaStyle(), fontSize = 20.sp)
+                                    }
+                                }
+                            }
+                            if (mode.romaji) Text(
                                 if (show) t.romaji else " ",
                                 fontSize = 11.sp,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,

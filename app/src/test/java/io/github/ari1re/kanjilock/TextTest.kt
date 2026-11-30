@@ -41,4 +41,19 @@ class TextTest {
             t,
         )
     }
+
+    @Test fun parsesKanaReadings() {
+        val t = TokenParser.parse("駅[eki|えき] まで[made] 行きます[ikimasu|いきます] 。")
+        assertEquals(Token("行きます", "ikimasu", "いきます"), t[2])
+        assertEquals("", t[1].kana)
+    }
+
+    @Test fun furiganaSitsOnlyOnKanji() {
+        assertEquals(listOf("行" to "い", "きます" to ""), Ruby.align("行きます", "いきます"))
+        assertEquals(listOf("お" to "", "名前" to "なまえ"), Ruby.align("お名前", "おなまえ"))
+        assertEquals(listOf("間" to "ま", "に" to "", "合" to "あ", "いました" to ""), Ruby.align("間に合いました", "まにあいました"))
+        assertEquals(listOf("実" to "じつ", "は" to ""), Ruby.align("実は", "じつわ"))
+        assertEquals(listOf("ください" to ""), Ruby.align("ください", ""))
+        assertEquals(listOf("日本語" to "にほんご"), Furigana.tokens("日本語[にほんご]を")[0].ruby)
+    }
 }

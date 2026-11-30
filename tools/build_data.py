@@ -224,6 +224,87 @@ PHRASES = [
     (1, "水に流す", "みずにながす", "mizu ni nagasu", "To let bygones be bygones", "昔[mukashi] の[no] こと[koto] は[wa] 水に流そう[mizu ni nagasou] 。", "Let's let bygones be bygones."),
 ]
 
+
+# ---------------------------------------------------------------- furigana
+ROMA = {}
+_rows = {
+    "": "a i u e o", "k": "ka ki ku ke ko", "s": "sa shi su se so", "t": "ta chi tsu te to",
+    "n": "na ni nu ne no", "h": "ha hi fu he ho", "m": "ma mi mu me mo", "y": "ya - yu - yo",
+    "r": "ra ri ru re ro", "w": "wa - - - wo", "g": "ga gi gu ge go", "z": "za ji zu ze zo",
+    "d": "da - - de do", "b": "ba bi bu be bo", "p": "pa pi pu pe po",
+}
+_kana = {
+    "": "あいうえお", "k": "かきくけこ", "s": "さしすせそ", "t": "たちつてと", "n": "なにぬねの",
+    "h": "はひふへほ", "m": "まみむめも", "y": "や-ゆ-よ", "r": "らりるれろ", "w": "わ---を",
+    "g": "がぎぐげご", "z": "ざじずぜぞ", "d": "だ--でど", "b": "ばびぶべぼ", "p": "ぱぴぷぺぽ",
+}
+for row, syl in _rows.items():
+    for r, k in zip(syl.split(), _kana[row]):
+        if r != "-" and k != "-":
+            ROMA[r] = k
+for base, i_kana in (("k", "き"), ("sh", "し"), ("ch", "ち"), ("n", "に"), ("h", "ひ"), ("m", "み"),
+                     ("r", "り"), ("g", "ぎ"), ("j", "じ"), ("b", "び"), ("p", "ぴ")):
+    for v, small in (("a", "ゃ"), ("u", "ゅ"), ("o", "ょ")):
+        key = (base + v) if base in ("sh", "ch", "j") else (base + "y" + v)
+        ROMA[key] = i_kana + small
+ROMA["wo"] = "を"
+
+
+def romaji_to_kana(r):
+    r = r.lower().replace(" ", "").replace("-", "")
+    out, i = "", 0
+    while i < len(r):
+        if r[i] == "'":
+            i += 1; continue
+        # small tsu: doubled consonant (tch -> っち)
+        if i + 1 < len(r) and r[i] not in "aeioun" and (r[i] == r[i + 1] or r[i:i + 3] == "tch"):
+            out += "っ"; i += 1; continue
+        for L in (3, 2, 1):
+            chunk = r[i:i + L]
+            if chunk in ROMA:
+                # 'n' + vowel/y is the n-row, otherwise ん
+                out += ROMA[chunk]; i += L; break
+        else:
+            if r[i] == "n":
+                out += "ん"; i += 1
+            else:
+                raise ValueError(f"can't convert romaji '{r}' at '{r[i:]}'")
+    return out
+
+
+def is_kanji(c):
+    return "一" <= c <= "鿿" or "㐀" <= c <= "䶿" or c in "々〆"
+
+
+def hira(s):
+    return "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in s)
+
+
+ALT = {"は": "[はわ]", "を": "[をお]", "へ": "[へえ]"}
+
+
+def align(surface, kana):
+    """Split surface into [(text, reading)] with readings only on kanji runs; None if it doesn't fit."""
+    runs, cur = [], ""
+    for c in surface:
+        if cur and is_kanji(cur[-1]) != is_kanji(c):
+            runs.append(cur); cur = ""
+        cur += c
+    if cur:
+        runs.append(cur)
+    pat = "".join("(.+?)" if is_kanji(r[0]) else "".join(ALT.get(c, re.escape(c)) for c in hira(r)) for r in runs)
+    m = re.fullmatch(pat, hira(kana))
+    if not m:
+        return None
+    out, g = [], 1
+    for r in runs:
+        if is_kanji(r[0]):
+            out.append((r, m.group(g))); g += 1
+        else:
+            out.append((r, ""))
+    return out
+
+
 KANJI_RE = re.compile(r"[㐀-䶿一-鿿々]")
 
 
@@ -248,6 +329,22 @@ def build():
             seen.add(eid)
             toks = tokens(ex)
             surface = "".join(t for t, _ in toks)
+            # add kana for kanji tokens:  行きます[ikimasu]  ->  行きます[ikimasu|いきます]
+            out_toks = []
+            for t, r in toks:
+                if r is not None and any(is_kanji(c) for c in t):
+                    try:
+                        kana = romaji_to_kana(r)
+                    except ValueError as err:
+                        errors.append(f"{eid}: {err}"); kana = ""
+                    if kana and align(t, kana) is None:
+                        errors.append(f"{eid}: furigana '{kana}' doesn't fit '{t}' (romaji '{r}')")
+                    out_toks.append(f"{t}[{r}|{kana}]")
+                elif r is not None:
+                    out_toks.append(f"{t}[{r}]")
+                else:
+                    out_toks.append(t)
+            ex = " ".join(out_toks)
             # every non-punctuation token must carry ASCII romaji
             for t, r in toks:
                 if r is None:

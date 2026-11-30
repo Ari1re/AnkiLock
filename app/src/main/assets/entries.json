@@ -7,7 +7,7 @@
 "reading": "ニチ・ジツ / ひ・か",
 "romaji": "nichi, jitsu / hi, ka",
 "meaning": "day, sun",
-"ex": "今日[kyou] は[wa] いい[ii] 天気[tenki] です[desu] ね[ne] 。",
+"ex": "今日[kyou|きょう] は[wa] いい[ii] 天気[tenki|てんき] です[desu] ね[ne] 。",
 "exEn": "The weather is nice today, isn't it?"
 },
 {
@@ -18,7 +18,7 @@
 "reading": "ゲツ・ガツ / つき",
 "romaji": "getsu, gatsu / tsuki",
 "meaning": "moon, month",
-"ex": "来月[raigetsu] 日本[nihon] に[ni] 行きます[ikimasu] 。",
+"ex": "来月[raigetsu|らいげつ] 日本[nihon|にほん] に[ni] 行きます[ikimasu|いきます] 。",
 "exEn": "I'm going to Japan next month."
 },
 {
@@ -29,7 +29,7 @@
 "reading": "カ / ひ",
 "romaji": "ka / hi",
 "meaning": "fire",
-"ex": "火曜日[kayoubi] に[ni] 会いましょう[aimashou] 。",
+"ex": "火曜日[kayoubi|かようび] に[ni] 会いましょう[aimashou|あいましょう] 。",
 "exEn": "Let's meet on Tuesday."
 },
 {
@@ -40,7 +40,7 @@
 "reading": "スイ / みず",
 "romaji": "sui / mizu",
 "meaning": "water",
-"ex": "水[mizu] を[o] 一杯[ippai] ください[kudasai] 。",
+"ex": "水[mizu|みず] を[o] 一杯[ippai|いっぱい] ください[kudasai] 。",
 "exEn": "A glass of water, please."
 },
 {
@@ -51,7 +51,7 @@
 "reading": "モク・ボク / き",
 "romaji": "moku, boku / ki",
 "meaning": "tree, wood",
-"ex": "公園[kouen] に[ni] 大きい[ookii] 木[ki] が[ga] あります[arimasu] 。",
+"ex": "公園[kouen|こうえん] に[ni] 大きい[ookii|おおきい] 木[ki|き] が[ga] あります[arimasu] 。",
 "exEn": "There is a big tree in the park."
 },
 {
@@ -62,7 +62,7 @@
 "reading": "キン・コン / かね",
 "romaji": "kin, kon / kane",
 "meaning": "gold, money",
-"ex": "お金[okane] が[ga] ありません[arimasen] 。",
+"ex": "お金[okane|おかね] が[ga] ありません[arimasen] 。",
 "exEn": "I don't have any money."
 },
 {
@@ -73,7 +73,7 @@
 "reading": "ド・ト / つち",
 "romaji": "do, to / tsuchi",
 "meaning": "earth, soil",
-"ex": "土曜日[doyoubi] は[wa] 休み[yasumi] です[desu] 。",
+"ex": "土曜日[doyoubi|どようび] は[wa] 休み[yasumi|やすみ] です[desu] 。",
 "exEn": "Saturday is my day off."
 },
 {
@@ -84,7 +84,7 @@
 "reading": "ジン・ニン / ひと",
 "romaji": "jin, nin / hito",
 "meaning": "person",
-"ex": "あの[ano] 人[hito] は[wa] 先生[sensei] です[desu] 。",
+"ex": "あの[ano] 人[hito|ひと] は[wa] 先生[sensei|せんせい] です[desu] 。",
 "exEn": "That person is a teacher."
 },
 {
@@ -95,7 +95,7 @@
 "reading": "サン / やま",
 "romaji": "san / yama",
 "meaning": "mountain",
-"ex": "山[yama] に[ni] 登りたい[noboritai] です[desu] 。",
+"ex": "山[yama|やま] に[ni] 登りたい[noboritai|のぼりたい] です[desu] 。",
 "exEn": "I want to climb a mountain."
 },
 {
@@ -106,7 +106,7 @@
 "reading": "セン / かわ",
 "romaji": "sen / kawa",
 "meaning": "river",
-"ex": "川[kawa] で[de] 泳ぎました[oyogimashita] 。",
+"ex": "川[kawa|かわ] で[de] 泳ぎました[oyogimashita|およぎました] 。",
 "exEn": "I swam in the river."
 },
 {
@@ -117,7 +117,7 @@
 "reading": "コウ・ク / くち",
 "romaji": "kou, ku / kuchi",
 "meaning": "mouth",
-"ex": "口[kuchi] を[o] 開けて[akete] ください[kudasai] 。",
+"ex": "口[kuchi|くち] を[o] 開けて[akete|あけて] ください[kudasai] 。",
 "exEn": "Please open your mouth."
 },
 {
@@ -128,7 +128,7 @@
 "reading": "モク / め",
 "romaji": "moku / me",
 "meaning": "eye",
-"ex": "目[me] が[ga] 痛い[itai] です[desu] 。",
+"ex": "目[me|め] が[ga] 痛い[itai|いたい] です[desu] 。",
 "exEn": "My eyes hurt."
 },
 {
@@ -139,7 +139,7 @@
 "reading": "シュ / て",
 "romaji": "shu / te",
 "meaning": "hand",
-"ex": "手[te] を[o] 洗って[aratte] ください[kudasai] 。",
+"ex": "手[te|て] を[o] 洗って[aratte|あらって] ください[kudasai] 。",
 "exEn": "Please wash your hands."
 },
 {
@@ -150,7 +150,7 @@
 "reading": "ダイ・タイ / おお(きい)",
 "romaji": "dai, tai / oo(kii)",
 "meaning": "big",
-"ex": "この[kono] 部屋[heya] は[wa] 大きい[ookii] です[desu] 。",
+"ex": "この[kono] 部屋[heya|へや] は[wa] 大きい[ookii|おおきい] です[desu] 。",
 "exEn": "This room is big."
 },
 {
@@ -161,7 +161,7 @@
 "reading": "ショウ / ちい(さい)・こ",
 "romaji": "shou / chii(sai), ko",
 "meaning": "small",
-"ex": "小さい[chiisai] 猫[neko] が[ga] います[imasu] 。",
+"ex": "小さい[chiisai|ちいさい] 猫[neko|ねこ] が[ga] います[imasu] 。",
 "exEn": "There's a small cat."
 },
 {
@@ -172,7 +172,7 @@
 "reading": "チュウ / なか",
 "romaji": "chuu / naka",
 "meaning": "middle, inside",
-"ex": "かばん[kaban] の[no] 中[naka] に[ni] 本[hon] が[ga] あります[arimasu] 。",
+"ex": "かばん[kaban] の[no] 中[naka|なか] に[ni] 本[hon|ほん] が[ga] あります[arimasu] 。",
 "exEn": "There's a book in the bag."
 },
 {
@@ -183,7 +183,7 @@
 "reading": "ジョウ / うえ・あ(がる)",
 "romaji": "jou / ue, a(garu)",
 "meaning": "up, above",
-"ex": "机[tsukue] の[no] 上[ue] に[ni] ペン[pen] が[ga] あります[arimasu] 。",
+"ex": "机[tsukue|つくえ] の[no] 上[ue|うえ] に[ni] ペン[pen] が[ga] あります[arimasu] 。",
 "exEn": "There's a pen on the desk."
 },
 {
@@ -194,7 +194,7 @@
 "reading": "カ・ゲ / した・さ(がる)",
 "romaji": "ka, ge / shita, sa(garu)",
 "meaning": "down, below",
-"ex": "いす[isu] の[no] 下[shita] に[ni] 犬[inu] が[ga] います[imasu] 。",
+"ex": "いす[isu] の[no] 下[shita|した] に[ni] 犬[inu|いぬ] が[ga] います[imasu] 。",
 "exEn": "There's a dog under the chair."
 },
 {
@@ -205,7 +205,7 @@
 "reading": "ホン / もと",
 "romaji": "hon / moto",
 "meaning": "book, origin",
-"ex": "毎晩[maiban] 本[hon] を[o] 読みます[yomimasu] 。",
+"ex": "毎晩[maiban|まいばん] 本[hon|ほん] を[o] 読みます[yomimasu|よみます] 。",
 "exEn": "I read a book every night."
 },
 {
@@ -216,7 +216,7 @@
 "reading": "ガク / まな(ぶ)",
 "romaji": "gaku / mana(bu)",
 "meaning": "study, learning",
-"ex": "大学[daigaku] で[de] 日本語[nihongo] を[o] 勉強しています[benkyou shiteimasu] 。",
+"ex": "大学[daigaku|だいがく] で[de] 日本語[nihongo|にほんご] を[o] 勉強しています[benkyou shiteimasu|べんきょうしています] 。",
 "exEn": "I'm studying Japanese at university."
 },
 {
@@ -227,7 +227,7 @@
 "reading": "セイ・ショウ / い(きる)・う(まれる)",
 "romaji": "sei, shou / i(kiru), u(mareru)",
 "meaning": "life, birth",
-"ex": "私[watashi] は[wa] 学生[gakusei] です[desu] 。",
+"ex": "私[watashi|わたし] は[wa] 学生[gakusei|がくせい] です[desu] 。",
 "exEn": "I'm a student."
 },
 {
@@ -238,7 +238,7 @@
 "reading": "セン / さき",
 "romaji": "sen / saki",
 "meaning": "ahead, previous",
-"ex": "先週[senshuu] 京都[kyouto] に[ni] 行きました[ikimashita] 。",
+"ex": "先週[senshuu|せんしゅう] 京都[kyouto|きょうと] に[ni] 行きました[ikimashita|いきました] 。",
 "exEn": "I went to Kyoto last week."
 },
 {
@@ -249,7 +249,7 @@
 "reading": "ネン / とし",
 "romaji": "nen / toshi",
 "meaning": "year",
-"ex": "来年[rainen] 日本[nihon] に[ni] 住みたい[sumitai] です[desu] 。",
+"ex": "来年[rainen|らいねん] 日本[nihon|にほん] に[ni] 住みたい[sumitai|すみたい] です[desu] 。",
 "exEn": "I want to live in Japan next year."
 },
 {
@@ -260,7 +260,7 @@
 "reading": "ジ / とき",
 "romaji": "ji / toki",
 "meaning": "time, hour",
-"ex": "今[ima] 何時[nanji] です[desu] か[ka] 。",
+"ex": "今[ima|いま] 何時[nanji|なんじ] です[desu] か[ka] 。",
 "exEn": "What time is it now?"
 },
 {
@@ -271,7 +271,7 @@
 "reading": "ショク / た(べる)",
 "romaji": "shoku / ta(beru)",
 "meaning": "eat, food",
-"ex": "朝ご飯[asagohan] を[o] 食べました[tabemashita] か[ka] 。",
+"ex": "朝ご飯[asagohan|あさごはん] を[o] 食べました[tabemashita|たべました] か[ka] 。",
 "exEn": "Did you eat breakfast?"
 },
 {
@@ -282,7 +282,7 @@
 "reading": "イン / の(む)",
 "romaji": "in / no(mu)",
 "meaning": "drink",
-"ex": "毎朝[maiasa] コーヒー[koohii] を[o] 飲みます[nomimasu] 。",
+"ex": "毎朝[maiasa|まいあさ] コーヒー[koohii] を[o] 飲みます[nomimasu|のみます] 。",
 "exEn": "I drink coffee every morning."
 },
 {
@@ -293,7 +293,7 @@
 "reading": "ケン / み(る)",
 "romaji": "ken / mi(ru)",
 "meaning": "see, look",
-"ex": "昨日[kinou] 映画[eiga] を[o] 見ました[mimashita] 。",
+"ex": "昨日[kinou|きのう] 映画[eiga|えいが] を[o] 見ました[mimashita|みました] 。",
 "exEn": "I watched a movie yesterday."
 },
 {
@@ -304,7 +304,7 @@
 "reading": "コウ・ギョウ / い(く)",
 "romaji": "kou, gyou / i(ku)",
 "meaning": "go",
-"ex": "駅[eki] まで[made] 歩いて[aruite] 行きます[ikimasu] 。",
+"ex": "駅[eki|えき] まで[made] 歩いて[aruite|あるいて] 行きます[ikimasu|いきます] 。",
 "exEn": "I walk to the station."
 },
 {
@@ -315,7 +315,7 @@
 "reading": "ライ / く(る)",
 "romaji": "rai / ku(ru)",
 "meaning": "come",
-"ex": "友達[tomodachi] が[ga] 家[ie] に[ni] 来ました[kimashita] 。",
+"ex": "友達[tomodachi|ともだち] が[ga] 家[ie|いえ] に[ni] 来ました[kimashita|きました] 。",
 "exEn": "A friend came to my house."
 },
 {
@@ -326,7 +326,7 @@
 "reading": "ウ / あめ",
 "romaji": "u / ame",
 "meaning": "rain",
-"ex": "明日[ashita] は[wa] 雨[ame] が[ga] 降る[furu] でしょう[deshou] 。",
+"ex": "明日[ashita|あした] は[wa] 雨[ame|あめ] が[ga] 降る[furu|ふる] でしょう[deshou] 。",
 "exEn": "It will probably rain tomorrow."
 },
 {
@@ -337,7 +337,7 @@
 "reading": "デン",
 "romaji": "den",
 "meaning": "electricity",
-"ex": "電車[densha] で[de] 会社[kaisha] に[ni] 行きます[ikimasu] 。",
+"ex": "電車[densha|でんしゃ] で[de] 会社[kaisha|かいしゃ] に[ni] 行きます[ikimasu|いきます] 。",
 "exEn": "I go to work by train."
 },
 {
@@ -348,7 +348,7 @@
 "reading": "メイ・ミョウ / な",
 "romaji": "mei, myou / na",
 "meaning": "name",
-"ex": "お名前[onamae] は[wa] 何[nan] です[desu] か[ka] 。",
+"ex": "お名前[onamae|おなまえ] は[wa] 何[nan|なん] です[desu] か[ka] 。",
 "exEn": "What is your name?"
 },
 {
@@ -359,7 +359,7 @@
 "reading": "カイ / あ(う)",
 "romaji": "kai / a(u)",
 "meaning": "meet, association",
-"ex": "駅[eki] で[de] 友達[tomodachi] に[ni] 会いました[aimashita] 。",
+"ex": "駅[eki|えき] で[de] 友達[tomodachi|ともだち] に[ni] 会いました[aimashita|あいました] 。",
 "exEn": "I met a friend at the station."
 },
 {
@@ -370,7 +370,7 @@
 "reading": "ドウ / おな(じ)",
 "romaji": "dou / ona(ji)",
 "meaning": "same",
-"ex": "私[watashi] たち[tachi] は[wa] 同じ[onaji] クラス[kurasu] です[desu] 。",
+"ex": "私[watashi|わたし] たち[tachi] は[wa] 同じ[onaji|おなじ] クラス[kurasu] です[desu] 。",
 "exEn": "We're in the same class."
 },
 {
@@ -381,7 +381,7 @@
 "reading": "ジ / こと",
 "romaji": "ji / koto",
 "meaning": "thing, matter",
-"ex": "仕事[shigoto] は[wa] 何時[nanji] に[ni] 終わります[owarimasu] か[ka] 。",
+"ex": "仕事[shigoto|しごと] は[wa] 何時[nanji|なんじ] に[ni] 終わります[owarimasu|おわります] か[ka] 。",
 "exEn": "What time does work end?"
 },
 {
@@ -392,7 +392,7 @@
 "reading": "ジ・シ / みずか(ら)",
 "romaji": "ji, shi / mizuka(ra)",
 "meaning": "self",
-"ex": "自分[jibun] で[de] 作りました[tsukurimashita] 。",
+"ex": "自分[jibun|じぶん] で[de] 作りました[tsukurimashita|つくりました] 。",
 "exEn": "I made it myself."
 },
 {
@@ -403,7 +403,7 @@
 "reading": "シャ / やしろ",
 "romaji": "sha / yashiro",
 "meaning": "company, shrine",
-"ex": "兄[ani] は[wa] 大きな[ookina] 会社[kaisha] で[de] 働いています[hataraiteimasu] 。",
+"ex": "兄[ani|あに] は[wa] 大きな[ookina|おおきな] 会社[kaisha|かいしゃ] で[de] 働いています[hataraiteimasu|はたらいています] 。",
 "exEn": "My older brother works at a big company."
 },
 {
@@ -414,7 +414,7 @@
 "reading": "ハツ・ホツ",
 "romaji": "hatsu, hotsu",
 "meaning": "departure, emit",
-"ex": "電車[densha] は[wa] 九時[kuji] に[ni] 出発します[shuppatsu shimasu] 。",
+"ex": "電車[densha|でんしゃ] は[wa] 九時[kuji|くじ] に[ni] 出発します[shuppatsu shimasu|しゅっぱつします] 。",
 "exEn": "The train departs at nine."
 },
 {
@@ -425,7 +425,7 @@
 "reading": "シャ / もの",
 "romaji": "sha / mono",
 "meaning": "person (who does)",
-"ex": "父[chichi] は[wa] 医者[isha] です[desu] 。",
+"ex": "父[chichi|ちち] は[wa] 医者[isha|いしゃ] です[desu] 。",
 "exEn": "My father is a doctor."
 },
 {
@@ -436,7 +436,7 @@
 "reading": "チ・ジ",
 "romaji": "chi, ji",
 "meaning": "ground, land",
-"ex": "地図[chizu] を[o] 見せて[misete] ください[kudasai] 。",
+"ex": "地図[chizu|ちず] を[o] 見せて[misete|みせて] ください[kudasai] 。",
 "exEn": "Please show me the map."
 },
 {
@@ -447,7 +447,7 @@
 "reading": "ギョウ・ゴウ / わざ",
 "romaji": "gyou, gou / waza",
 "meaning": "business, work",
-"ex": "授業[jugyou] は[wa] 三時[sanji] に[ni] 終わります[owarimasu] 。",
+"ex": "授業[jugyou|じゅぎょう] は[wa] 三時[sanji|さんじ] に[ni] 終わります[owarimasu|おわります] 。",
 "exEn": "Class ends at three."
 },
 {
@@ -458,7 +458,7 @@
 "reading": "ホウ / かた",
 "romaji": "hou / kata",
 "meaning": "direction, way",
-"ex": "この[kono] 漢字[kanji] の[no] 読み方[yomikata] を[o] 教えて[oshiete] ください[kudasai] 。",
+"ex": "この[kono] 漢字[kanji|かんじ] の[no] 読み方[yomikata|よみかた] を[o] 教えて[oshiete|おしえて] ください[kudasai] 。",
 "exEn": "Please tell me how to read this kanji."
 },
 {
@@ -469,7 +469,7 @@
 "reading": "シン / あたら(しい)",
 "romaji": "shin / atara(shii)",
 "meaning": "new",
-"ex": "新しい[atarashii] 靴[kutsu] を[o] 買いました[kaimashita] 。",
+"ex": "新しい[atarashii|あたらしい] 靴[kutsu|くつ] を[o] 買いました[kaimashita|かいました] 。",
 "exEn": "I bought new shoes."
 },
 {
@@ -480,7 +480,7 @@
 "reading": "ジョウ / ば",
 "romaji": "jou / ba",
 "meaning": "place",
-"ex": "駐車場[chuushajou] は[wa] どこ[doko] です[desu] か[ka] 。",
+"ex": "駐車場[chuushajou|ちゅうしゃじょう] は[wa] どこ[doko] です[desu] か[ka] 。",
 "exEn": "Where is the parking lot?"
 },
 {
@@ -491,7 +491,7 @@
 "reading": "イン",
 "romaji": "in",
 "meaning": "member, staff",
-"ex": "彼[kare] は[wa] 会社員[kaishain] です[desu] 。",
+"ex": "彼[kare|かれ] は[wa] 会社員[kaishain|かいしゃいん] です[desu] 。",
 "exEn": "He's an office worker."
 },
 {
@@ -502,7 +502,7 @@
 "reading": "リツ / た(つ)",
 "romaji": "ritsu / ta(tsu)",
 "meaning": "stand",
-"ex": "ドア[doa] の[no] 前[mae] に[ni] 立って[tatte] ください[kudasai] 。",
+"ex": "ドア[doa] の[no] 前[mae|まえ] に[ni] 立って[tatte|たって] ください[kudasai] 。",
 "exEn": "Please stand in front of the door."
 },
 {
@@ -513,7 +513,7 @@
 "reading": "カイ / あ(ける)・ひら(く)",
 "romaji": "kai / a(keru), hira(ku)",
 "meaning": "open",
-"ex": "窓[mado] を[o] 開けても[aketemo] いい[ii] です[desu] か[ka] 。",
+"ex": "窓[mado|まど] を[o] 開けても[aketemo|あけても] いい[ii] です[desu] か[ka] 。",
 "exEn": "May I open the window?"
 },
 {
@@ -524,7 +524,7 @@
 "reading": "シ / おも(う)",
 "romaji": "shi / omo(u)",
 "meaning": "think",
-"ex": "明日[ashita] は[wa] 晴れる[hareru] と[to] 思います[omoimasu] 。",
+"ex": "明日[ashita|あした] は[wa] 晴れる[hareru|はれる] と[to] 思います[omoimasu|おもいます] 。",
 "exEn": "I think it'll be sunny tomorrow."
 },
 {
@@ -535,7 +535,7 @@
 "reading": "キュウ / いそ(ぐ)",
 "romaji": "kyuu / iso(gu)",
 "meaning": "hurry, sudden",
-"ex": "急いで[isoide] ください[kudasai] 。",
+"ex": "急いで[isoide|いそいで] ください[kudasai] 。",
 "exEn": "Please hurry."
 },
 {
@@ -546,7 +546,7 @@
 "reading": "リョウ",
 "romaji": "ryou",
 "meaning": "fee, materials",
-"ex": "母[haha] は[wa] 料理[ryouri] が[ga] 上手[jouzu] です[desu] 。",
+"ex": "母[haha|はは] は[wa] 料理[ryouri|りょうり] が[ga] 上手[jouzu|じょうず] です[desu] 。",
 "exEn": "My mother is good at cooking."
 },
 {
@@ -557,7 +557,7 @@
 "reading": "リョ / たび",
 "romaji": "ryo / tabi",
 "meaning": "trip, travel",
-"ex": "夏休み[natsuyasumi] に[ni] 旅行します[ryokou shimasu] 。",
+"ex": "夏休み[natsuyasumi|なつやすみ] に[ni] 旅行します[ryokou shimasu|りょこうします] 。",
 "exEn": "I'll travel during summer vacation."
 },
 {
@@ -568,7 +568,7 @@
 "reading": "シャ / うつ(す)",
 "romaji": "sha / utsu(su)",
 "meaning": "copy, photograph",
-"ex": "ここ[koko] で[de] 写真[shashin] を[o] 撮っても[tottemo] いい[ii] です[desu] か[ka] 。",
+"ex": "ここ[koko] で[de] 写真[shashin|しゃしん] を[o] 撮っても[tottemo|とっても] いい[ii] です[desu] か[ka] 。",
 "exEn": "May I take photos here?"
 },
 {
@@ -579,7 +579,7 @@
 "reading": "ヤ / よる",
 "romaji": "ya / yoru",
 "meaning": "night",
-"ex": "夜[yoru] 遅く[osoku] まで[made] 起きていました[okiteimashita] 。",
+"ex": "夜[yoru|よる] 遅く[osoku|おそく] まで[made] 起きていました[okiteimashita|おきていました] 。",
 "exEn": "I was up until late at night."
 },
 {
@@ -590,7 +590,7 @@
 "reading": "セイ・ショウ / まつりごと",
 "romaji": "sei, shou / matsurigoto",
 "meaning": "politics, government",
-"ex": "政治[seiji] に[ni] 興味[kyoumi] が[ga] あります[arimasu] 。",
+"ex": "政治[seiji|せいじ] に[ni] 興味[kyoumi|きょうみ] が[ga] あります[arimasu] 。",
 "exEn": "I'm interested in politics."
 },
 {
@@ -601,7 +601,7 @@
 "reading": "ギ",
 "romaji": "gi",
 "meaning": "deliberation, discussion",
-"ex": "会議[kaigi] は[wa] 二時[niji] から[kara] です[desu] 。",
+"ex": "会議[kaigi|かいぎ] は[wa] 二時[niji|にじ] から[kara] です[desu] 。",
 "exEn": "The meeting starts at two."
 },
 {
@@ -612,7 +612,7 @@
 "reading": "ミン / たみ",
 "romaji": "min / tami",
 "meaning": "people, nation",
-"ex": "国民[kokumin] の[no] 声[koe] を[o] 聞く[kiku] べき[beki] だ[da] 。",
+"ex": "国民[kokumin|こくみん] の[no] 声[koe|こえ] を[o] 聞く[kiku|きく] べき[beki] だ[da] 。",
 "exEn": "We should listen to the voice of the people."
 },
 {
@@ -623,7 +623,7 @@
 "reading": "レン / つ(れる)",
 "romaji": "ren / tsu(reru)",
 "meaning": "take along, link",
-"ex": "犬[inu] を[o] 散歩[sanpo] に[ni] 連れて[tsurete] 行きます[ikimasu] 。",
+"ex": "犬[inu|いぬ] を[o] 散歩[sanpo|さんぽ] に[ni] 連れて[tsurete|つれて] 行きます[ikimasu|いきます] 。",
 "exEn": "I take the dog for a walk."
 },
 {
@@ -634,7 +634,7 @@
 "reading": "タイ・ツイ",
 "romaji": "tai, tsui",
 "meaning": "opposite, versus",
-"ex": "その[sono] 意見[iken] に[ni] 反対[hantai] です[desu] 。",
+"ex": "その[sono] 意見[iken|いけん] に[ni] 反対[hantai|はんたい] です[desu] 。",
 "exEn": "I'm against that opinion."
 },
 {
@@ -645,7 +645,7 @@
 "reading": "ブ",
 "romaji": "bu",
 "meaning": "section, part",
-"ex": "部屋[heya] を[o] 掃除しました[souji shimashita] 。",
+"ex": "部屋[heya|へや] を[o] 掃除しました[souji shimashita|そうじしました] 。",
 "exEn": "I cleaned my room."
 },
 {
@@ -656,7 +656,7 @@
 "reading": "ゴウ / あ(う)",
 "romaji": "gou / a(u)",
 "meaning": "fit, join",
-"ex": "時間[jikan] に[ni] 間に合いました[maniaimashita] 。",
+"ex": "時間[jikan|じかん] に[ni] 間に合いました[maniaimashita|まにあいました] 。",
 "exEn": "I made it in time."
 },
 {
@@ -667,7 +667,7 @@
 "reading": "シ / いち",
 "romaji": "shi / ichi",
 "meaning": "city, market",
-"ex": "市役所[shiyakusho] は[wa] 駅[eki] の[no] 近く[chikaku] に[ni] あります[arimasu] 。",
+"ex": "市役所[shiyakusho|しやくしょ] は[wa] 駅[eki|えき] の[no] 近く[chikaku|ちかく] に[ni] あります[arimasu] 。",
 "exEn": "City hall is near the station."
 },
 {
@@ -678,7 +678,7 @@
 "reading": "ナイ / うち",
 "romaji": "nai / uchi",
 "meaning": "inside, within",
-"ex": "案内して[annai shite] くれて[kurete] ありがとう[arigatou] 。",
+"ex": "案内して[annai shite|あんないして] くれて[kurete] ありがとう[arigatou] 。",
 "exEn": "Thanks for showing me around."
 },
 {
@@ -689,7 +689,7 @@
 "reading": "ソウ・ショウ / あい",
 "romaji": "sou, shou / ai",
 "meaning": "mutual, together",
-"ex": "先生[sensei] に[ni] 相談しました[soudan shimashita] 。",
+"ex": "先生[sensei|せんせい] に[ni] 相談しました[soudan shimashita|そうだんしました] 。",
 "exEn": "I consulted my teacher."
 },
 {
@@ -700,7 +700,7 @@
 "reading": "テイ・ジョウ / さだ(める)",
 "romaji": "tei, jou / sada(meru)",
 "meaning": "determine, fix",
-"ex": "週末[shuumatsu] の[no] 予定[yotei] は[wa] あります[arimasu] か[ka] 。",
+"ex": "週末[shuumatsu|しゅうまつ] の[no] 予定[yotei|よてい] は[wa] あります[arimasu] か[ka] 。",
 "exEn": "Do you have plans for the weekend?"
 },
 {
@@ -711,7 +711,7 @@
 "reading": "カイ / まわ(る)",
 "romaji": "kai / mawa(ru)",
 "meaning": "times, turn around",
-"ex": "一日[ichinichi] に[ni] 三回[sankai] 薬[kusuri] を[o] 飲みます[nomimasu] 。",
+"ex": "一日[ichinichi|いちにち] に[ni] 三回[sankai|さんかい] 薬[kusuri|くすり] を[o] 飲みます[nomimasu|のみます] 。",
 "exEn": "I take medicine three times a day."
 },
 {
@@ -722,7 +722,7 @@
 "reading": "セン / えら(ぶ)",
 "romaji": "sen / era(bu)",
 "meaning": "choose",
-"ex": "好きな[sukina] 色[iro] を[o] 選んで[erande] ください[kudasai] 。",
+"ex": "好きな[sukina|すきな] 色[iro|いろ] を[o] 選んで[erande|えらんで] ください[kudasai] 。",
 "exEn": "Please pick a color you like."
 },
 {
@@ -733,7 +733,7 @@
 "reading": "ベイ・マイ / こめ",
 "romaji": "bei, mai / kome",
 "meaning": "rice, America",
-"ex": "米[kome] を[o] 炊きました[takimashita] 。",
+"ex": "米[kome|こめ] を[o] 炊きました[takimashita|たきました] 。",
 "exEn": "I cooked rice."
 },
 {
@@ -744,7 +744,7 @@
 "reading": "ジツ / み・みの(る)",
 "romaji": "jitsu / mi, mino(ru)",
 "meaning": "truth, fruit",
-"ex": "実は[jitsu wa] 、 明日[ashita] 休みます[yasumimasu] 。",
+"ex": "実は[jitsu wa|じつわ] 、 明日[ashita|あした] 休みます[yasumimasu|やすみます] 。",
 "exEn": "Actually, I'm taking tomorrow off."
 },
 {
@@ -755,7 +755,7 @@
 "reading": "カン",
 "romaji": "kan",
 "meaning": "feeling, sense",
-"ex": "日本[nihon] の[no] 文化[bunka] に[ni] 感動しました[kandou shimashita] 。",
+"ex": "日本[nihon|にほん] の[no] 文化[bunka|ぶんか] に[ni] 感動しました[kandou shimashita|かんどうしました] 。",
 "exEn": "I was moved by Japanese culture."
 },
 {
@@ -766,7 +766,7 @@
 "reading": "トウ",
 "romaji": "tou",
 "meaning": "party, faction",
-"ex": "新しい[atarashii] 政党[seitou] が[ga] できた[dekita] 。",
+"ex": "新しい[atarashii|あたらしい] 政党[seitou|せいとう] が[ga] できた[dekita] 。",
 "exEn": "A new political party was formed."
 },
 {
@@ -777,7 +777,7 @@
 "reading": "キョウ",
 "romaji": "kyou",
 "meaning": "cooperation",
-"ex": "みんな[minna] で[de] 協力しましょう[kyouryoku shimashou] 。",
+"ex": "みんな[minna] で[de] 協力しましょう[kyouryoku shimashou|きょうりょくしましょう] 。",
 "exEn": "Let's all work together."
 },
 {
@@ -788,7 +788,7 @@
 "reading": "ソウ",
 "romaji": "sou",
 "meaning": "general, total",
-"ex": "総理大臣[souri daijin] が[ga] 会見[kaiken] を[o] 開いた[hiraita] 。",
+"ex": "総理大臣[souri daijin|そうりだいじん] が[ga] 会見[kaiken|かいけん] を[o] 開いた[hiraita|ひらいた] 。",
 "exEn": "The prime minister held a press conference."
 },
 {
@@ -799,7 +799,7 @@
 "reading": "ク",
 "romaji": "ku",
 "meaning": "ward, district",
-"ex": "私[watashi] は[wa] 新宿区[shinjuku-ku] に[ni] 住んでいます[sundeimasu] 。",
+"ex": "私[watashi|わたし] は[wa] 新宿区[shinjuku-ku|しんじゅくく] に[ni] 住んでいます[sundeimasu|すんでいます] 。",
 "exEn": "I live in Shinjuku ward."
 },
 {
@@ -810,7 +810,7 @@
 "reading": "リョウ",
 "romaji": "ryou",
 "meaning": "territory, receive",
-"ex": "領収書[ryoushuusho] を[o] ください[kudasai] 。",
+"ex": "領収書[ryoushuusho|りょうしゅうしょ] を[o] ください[kudasai] 。",
 "exEn": "A receipt, please."
 },
 {
@@ -821,7 +821,7 @@
 "reading": "ケン",
 "romaji": "ken",
 "meaning": "prefecture",
-"ex": "出身[shusshin] は[wa] 何県[nanken] です[desu] か[ka] 。",
+"ex": "出身[shusshin|しゅっしん] は[wa] 何県[nanken|なんけん] です[desu] か[ka] 。",
 "exEn": "Which prefecture are you from?"
 },
 {
@@ -832,7 +832,7 @@
 "reading": "セツ / もう(ける)",
 "romaji": "setsu / mou(keru)",
 "meaning": "establish, set up",
-"ex": "アプリ[apuri] の[no] 設定[settei] を[o] 変えました[kaemashita] 。",
+"ex": "アプリ[apuri] の[no] 設定[settei|せってい] を[o] 変えました[kaemashita|かえました] 。",
 "exEn": "I changed the app's settings."
 },
 {
@@ -843,7 +843,7 @@
 "reading": "カイ / あらた(める)",
 "romaji": "kai / arata(meru)",
 "meaning": "reform, revise",
-"ex": "駅[eki] の[no] 改札[kaisatsu] で[de] 待っています[matteimasu] 。",
+"ex": "駅[eki|えき] の[no] 改札[kaisatsu|かいさつ] で[de] 待っています[matteimasu|まっています] 。",
 "exEn": "I'm waiting at the station ticket gate."
 },
 {
@@ -854,7 +854,7 @@
 "reading": "フ",
 "romaji": "fu",
 "meaning": "urban prefecture, government office",
-"ex": "京都府[kyouto-fu] は[wa] 歴史[rekishi] が[ga] 長い[nagai] 。",
+"ex": "京都府[kyouto-fu|きょうとふ] は[wa] 歴史[rekishi|れきし] が[ga] 長い[nagai|ながい] 。",
 "exEn": "Kyoto Prefecture has a long history."
 },
 {
@@ -865,7 +865,7 @@
 "reading": "サイ / きわ",
 "romaji": "sai / kiwa",
 "meaning": "occasion, edge",
-"ex": "国際[kokusai] 交流[kouryuu] の[no] イベント[ibento] に[ni] 参加しました[sanka shimashita] 。",
+"ex": "国際[kokusai|こくさい] 交流[kouryuu|こうりゅう] の[no] イベント[ibento] に[ni] 参加しました[sanka shimashita|さんかしました] 。",
 "exEn": "I took part in an international exchange event."
 },
 {
@@ -876,7 +876,7 @@
 "reading": "ハン・バン",
 "romaji": "han, ban",
 "meaning": "judgment, seal",
-"ex": "その[sono] 映画[eiga] は[wa] 評判[hyouban] が[ga] いい[ii] 。",
+"ex": "その[sono] 映画[eiga|えいが] は[wa] 評判[hyouban|ひょうばん] が[ga] いい[ii] 。",
 "exEn": "That movie has a good reputation."
 },
 {
@@ -887,7 +887,7 @@
 "reading": "サイ / す(む)",
 "romaji": "sai / su(mu)",
 "meaning": "finish, settle",
-"ex": "支払い[shiharai] は[wa] もう[mou] 済みました[sumimashita] 。",
+"ex": "支払い[shiharai|しはらい] は[wa] もう[mou] 済みました[sumimashita|すみました] 。",
 "exEn": "The payment is already done."
 },
 {
@@ -898,7 +898,7 @@
 "reading": "ケン",
 "romaji": "ken",
 "meaning": "constitution, law",
-"ex": "憲法[kenpou] の[no] 改正[kaisei] に[ni] ついて[tsuite] 議論[giron] が[ga] 続いている[tsuzuiteiru] 。",
+"ex": "憲法[kenpou|けんぽう] の[no] 改正[kaisei|かいせい] に[ni] ついて[tsuite] 議論[giron|ぎろん] が[ga] 続いている[tsuzuiteiru|つずいている] 。",
 "exEn": "Debate continues over amending the constitution."
 },
 {
@@ -909,7 +909,7 @@
 "reading": "シュウ",
 "romaji": "shuu",
 "meaning": "masses, multitude",
-"ex": "観衆[kanshuu] から[kara] 大きな[ookina] 拍手[hakushu] が[ga] 起きた[okita] 。",
+"ex": "観衆[kanshuu|かんしゅう] から[kara] 大きな[ookina|おおきな] 拍手[hakushu|はくしゅ] が[ga] 起きた[okita|おきた] 。",
 "exEn": "Loud applause rose from the audience."
 },
 {
@@ -920,7 +920,7 @@
 "reading": "キョ・コ",
 "romaji": "kyo, ko",
 "meaning": "basis, foothold",
-"ex": "証拠[shouko] が[ga] 見つからない[mitsukaranai] 。",
+"ex": "証拠[shouko|しょうこ] が[ga] 見つからない[mitsukaranai|みつからない] 。",
 "exEn": "No evidence can be found."
 },
 {
@@ -931,7 +931,7 @@
 "reading": "ヨク / おさ(える)",
 "romaji": "yoku / osa(eru)",
 "meaning": "suppress, restrain",
-"ex": "怒り[ikari] を[o] 抑える[osaeru] の[no] は[wa] 難しい[muzukashii] 。",
+"ex": "怒り[ikari|いかり] を[o] 抑える[osaeru|おさえる] の[no] は[wa] 難しい[muzukashii|むずかしい] 。",
 "exEn": "It's hard to hold back anger."
 },
 {
@@ -942,7 +942,7 @@
 "reading": "ソ",
 "romaji": "so",
 "meaning": "set aside, measure",
-"ex": "政府[seifu] は[wa] 新しい[atarashii] 措置[sochi] を[o] 取った[totta] 。",
+"ex": "政府[seifu|せいふ] は[wa] 新しい[atarashii|あたらしい] 措置[sochi|そち] を[o] 取った[totta|とった] 。",
 "exEn": "The government took new measures."
 },
 {
@@ -953,7 +953,7 @@
 "reading": "ケイ / たずさ(える)",
 "romaji": "kei / tazusa(eru)",
 "meaning": "carry, cooperate",
-"ex": "携帯[keitai] を[o] 家[ie] に[ni] 忘れた[wasureta] 。",
+"ex": "携帯[keitai|けいたい] を[o] 家[ie|いえ] に[ni] 忘れた[wasureta|わすれた] 。",
 "exEn": "I left my phone at home."
 },
 {
@@ -964,7 +964,7 @@
 "reading": "ケン",
 "romaji": "ken",
 "meaning": "humble, modest",
-"ex": "彼[kare] は[wa] いつも[itsumo] 謙虚[kenkyo] だ[da] 。",
+"ex": "彼[kare|かれ] は[wa] いつも[itsumo] 謙虚[kenkyo|けんきょ] だ[da] 。",
 "exEn": "He's always modest."
 },
 {
@@ -975,7 +975,7 @@
 "reading": "ミ",
 "romaji": "mi",
 "meaning": "charm, fascinate",
-"ex": "この[kono] 町[machi] の[no] 魅力[miryoku] は[wa] 静けさ[shizukesa] だ[da] 。",
+"ex": "この[kono] 町[machi|まち] の[no] 魅力[miryoku|みりょく] は[wa] 静けさ[shizukesa|しずけさ] だ[da] 。",
 "exEn": "This town's charm is its quiet."
 },
 {
@@ -986,7 +986,7 @@
 "reading": "ケイ / かたむ(く)",
 "romaji": "kei / katamu(ku)",
 "meaning": "lean, tendency",
-"ex": "物価[bukka] が[ga] 上がる[agaru] 傾向[keikou] に[ni] ある[aru] 。",
+"ex": "物価[bukka|ぶっか] が[ga] 上がる[agaru|あがる] 傾向[keikou|けいこう] に[ni] ある[aru] 。",
 "exEn": "Prices are tending to rise."
 },
 {
@@ -997,7 +997,7 @@
 "reading": "シン / つつし(む)",
 "romaji": "shin / tsutsushi(mu)",
 "meaning": "careful, discreet",
-"ex": "慎重に[shinchou ni] 判断して[handan shite] ください[kudasai] 。",
+"ex": "慎重に[shinchou ni|しんちょうに] 判断して[handan shite|はんだんして] ください[kudasai] 。",
 "exEn": "Please judge carefully."
 },
 {
@@ -1008,7 +1008,7 @@
 "reading": "タン / ほころ(びる)",
 "romaji": "tan / hokoro(biru)",
 "meaning": "come apart, unravel",
-"ex": "計画[keikaku] が[ga] 破綻した[hatan shita] 。",
+"ex": "計画[keikaku|けいかく] が[ga] 破綻した[hatan shita|はたんした] 。",
 "exEn": "The plan fell apart."
 },
 {
@@ -1019,7 +1019,7 @@
 "reading": "ショウ",
 "romaji": "shou",
 "meaning": "encourage, urge",
-"ex": "大学[daigaku] から[kara] 奨学金[shougakukin] を[o] もらった[moratta] 。",
+"ex": "大学[daigaku|だいがく] から[kara] 奨学金[shougakukin|しょうがくきん] を[o] もらった[moratta] 。",
 "exEn": "I received a scholarship from the university."
 },
 {
@@ -1030,7 +1030,7 @@
 "reading": "たべもの",
 "romaji": "tabemono",
 "meaning": "food",
-"ex": "好きな[sukina] 食べ物[tabemono] は[wa] 何[nan] です[desu] か[ka] 。",
+"ex": "好きな[sukina|すきな] 食べ物[tabemono|たべもの] は[wa] 何[nan|なん] です[desu] か[ka] 。",
 "exEn": "What's your favorite food?"
 },
 {
@@ -1041,7 +1041,7 @@
 "reading": "ともだち",
 "romaji": "tomodachi",
 "meaning": "friend",
-"ex": "友達[tomodachi] と[to] 映画[eiga] を[o] 見ました[mimashita] 。",
+"ex": "友達[tomodachi|ともだち] と[to] 映画[eiga|えいが] を[o] 見ました[mimashita|みました] 。",
 "exEn": "I watched a movie with a friend."
 },
 {
@@ -1052,7 +1052,7 @@
 "reading": "てんき",
 "romaji": "tenki",
 "meaning": "weather",
-"ex": "今日[kyou] は[wa] 天気[tenki] が[ga] いい[ii] です[desu] ね[ne] 。",
+"ex": "今日[kyou|きょう] は[wa] 天気[tenki|てんき] が[ga] いい[ii] です[desu] ね[ne] 。",
 "exEn": "Nice weather today, isn't it?"
 },
 {
@@ -1063,7 +1063,7 @@
 "reading": "でんしゃ",
 "romaji": "densha",
 "meaning": "train",
-"ex": "電車[densha] が[ga] 遅れています[okureteimasu] 。",
+"ex": "電車[densha|でんしゃ] が[ga] 遅れています[okureteimasu|おくれています] 。",
 "exEn": "The train is delayed."
 },
 {
@@ -1074,7 +1074,7 @@
 "reading": "せんせい",
 "romaji": "sensei",
 "meaning": "teacher",
-"ex": "先生[sensei] 、 質問[shitsumon] が[ga] あります[arimasu] 。",
+"ex": "先生[sensei|せんせい] 、 質問[shitsumon|しつもん] が[ga] あります[arimasu] 。",
 "exEn": "Teacher, I have a question."
 },
 {
@@ -1085,7 +1085,7 @@
 "reading": "まいにち",
 "romaji": "mainichi",
 "meaning": "every day",
-"ex": "毎日[mainichi] 日本語[nihongo] を[o] 勉強します[benkyou shimasu] 。",
+"ex": "毎日[mainichi|まいにち] 日本語[nihongo|にほんご] を[o] 勉強します[benkyou shimasu|べんきょうします] 。",
 "exEn": "I study Japanese every day."
 },
 {
@@ -1096,7 +1096,7 @@
 "reading": "あさごはん",
 "romaji": "asagohan",
 "meaning": "breakfast",
-"ex": "朝ご飯[asagohan] に[ni] パン[pan] を[o] 食べました[tabemashita] 。",
+"ex": "朝ご飯[asagohan|あさごはん] に[ni] パン[pan] を[o] 食べました[tabemashita|たべました] 。",
 "exEn": "I had bread for breakfast."
 },
 {
@@ -1107,7 +1107,7 @@
 "reading": "えき",
 "romaji": "eki",
 "meaning": "station",
-"ex": "駅[eki] は[wa] どこ[doko] です[desu] か[ka] 。",
+"ex": "駅[eki|えき] は[wa] どこ[doko] です[desu] か[ka] 。",
 "exEn": "Where is the station?"
 },
 {
@@ -1118,7 +1118,7 @@
 "reading": "じかん",
 "romaji": "jikan",
 "meaning": "time",
-"ex": "時間[jikan] が[ga] ありません[arimasen] 。",
+"ex": "時間[jikan|じかん] が[ga] ありません[arimasen] 。",
 "exEn": "I don't have time."
 },
 {
@@ -1129,7 +1129,7 @@
 "reading": "かいもの",
 "romaji": "kaimono",
 "meaning": "shopping",
-"ex": "週末[shuumatsu] に[ni] 買い物[kaimono] に[ni] 行きます[ikimasu] 。",
+"ex": "週末[shuumatsu|しゅうまつ] に[ni] 買い物[kaimono|かいもの] に[ni] 行きます[ikimasu|いきます] 。",
 "exEn": "I'll go shopping on the weekend."
 },
 {
@@ -1140,7 +1140,7 @@
 "reading": "びょういん",
 "romaji": "byouin",
 "meaning": "hospital",
-"ex": "病院[byouin] に[ni] 行った[itta] ほう[hou] が[ga] いい[ii] です[desu] よ[yo] 。",
+"ex": "病院[byouin|びょういん] に[ni] 行った[itta|いった] ほう[hou] が[ga] いい[ii] です[desu] よ[yo] 。",
 "exEn": "You'd better go to the hospital."
 },
 {
@@ -1151,7 +1151,7 @@
 "reading": "げんき",
 "romaji": "genki",
 "meaning": "healthy, energetic",
-"ex": "お元気[ogenki] です[desu] か[ka] 。",
+"ex": "お元気[ogenki|おげんき] です[desu] か[ka] 。",
 "exEn": "How are you?"
 },
 {
@@ -1162,7 +1162,7 @@
 "reading": "だいじょうぶ",
 "romaji": "daijoubu",
 "meaning": "okay, all right",
-"ex": "大丈夫[daijoubu] です[desu] か[ka] 。",
+"ex": "大丈夫[daijoubu|だいじょうぶ] です[desu] か[ka] 。",
 "exEn": "Are you okay?"
 },
 {
@@ -1173,7 +1173,7 @@
 "reading": "べんきょう",
 "romaji": "benkyou",
 "meaning": "study",
-"ex": "図書館[toshokan] で[de] 勉強しましょう[benkyou shimashou] 。",
+"ex": "図書館[toshokan|としょかん] で[de] 勉強しましょう[benkyou shimashou|べんきょうしましょう] 。",
 "exEn": "Let's study at the library."
 },
 {
@@ -1184,7 +1184,7 @@
 "reading": "やすみ",
 "romaji": "yasumi",
 "meaning": "rest, day off",
-"ex": "明日[ashita] は[wa] 休み[yasumi] です[desu] 。",
+"ex": "明日[ashita|あした] は[wa] 休み[yasumi|やすみ] です[desu] 。",
 "exEn": "Tomorrow is a day off."
 },
 {
@@ -1195,7 +1195,7 @@
 "reading": "けいけん",
 "romaji": "keiken",
 "meaning": "experience",
-"ex": "海外[kaigai] で[de] 働いた[hataraita] 経験[keiken] が[ga] あります[arimasu] 。",
+"ex": "海外[kaigai|かいがい] で[de] 働いた[hataraita|はたらいた] 経験[keiken|けいけん] が[ga] あります[arimasu] 。",
 "exEn": "I have experience working abroad."
 },
 {
@@ -1206,7 +1206,7 @@
 "reading": "じゅんび",
 "romaji": "junbi",
 "meaning": "preparation",
-"ex": "旅行[ryokou] の[no] 準備[junbi] は[wa] できました[dekimashita] か[ka] 。",
+"ex": "旅行[ryokou|りょこう] の[no] 準備[junbi|じゅんび] は[wa] できました[dekimashita] か[ka] 。",
 "exEn": "Are you ready for the trip?"
 },
 {
@@ -1217,7 +1217,7 @@
 "reading": "せつめい",
 "romaji": "setsumei",
 "meaning": "explanation",
-"ex": "もう一度[mou ichido] 説明して[setsumei shite] ください[kudasai] 。",
+"ex": "もう一度[mou ichido|もういちど] 説明して[setsumei shite|せつめいして] ください[kudasai] 。",
 "exEn": "Please explain it once more."
 },
 {
@@ -1228,7 +1228,7 @@
 "reading": "よやく",
 "romaji": "yoyaku",
 "meaning": "reservation",
-"ex": "レストラン[resutoran] を[o] 予約しました[yoyaku shimashita] 。",
+"ex": "レストラン[resutoran] を[o] 予約しました[yoyaku shimashita|よやくしました] 。",
 "exEn": "I booked a restaurant."
 },
 {
@@ -1239,7 +1239,7 @@
 "reading": "あんしん",
 "romaji": "anshin",
 "meaning": "relief, peace of mind",
-"ex": "それ[sore] を[o] 聞いて[kiite] 安心しました[anshin shimashita] 。",
+"ex": "それ[sore] を[o] 聞いて[kiite|きいて] 安心しました[anshin shimashita|あんしんしました] 。",
 "exEn": "I was relieved to hear that."
 },
 {
@@ -1250,7 +1250,7 @@
 "reading": "しゅみ",
 "romaji": "shumi",
 "meaning": "hobby",
-"ex": "私[watashi] の[no] 趣味[shumi] は[wa] ゲーム[geemu] です[desu] 。",
+"ex": "私[watashi|わたし] の[no] 趣味[shumi|しゅみ] は[wa] ゲーム[geemu] です[desu] 。",
 "exEn": "My hobby is games."
 },
 {
@@ -1261,7 +1261,7 @@
 "reading": "やくそく",
 "romaji": "yakusoku",
 "meaning": "promise, appointment",
-"ex": "約束[yakusoku] を[o] 守って[mamotte] ください[kudasai] 。",
+"ex": "約束[yakusoku|やくそく] を[o] 守って[mamotte|まもって] ください[kudasai] 。",
 "exEn": "Please keep your promise."
 },
 {
@@ -1272,7 +1272,7 @@
 "reading": "ひつよう",
 "romaji": "hitsuyou",
 "meaning": "necessary",
-"ex": "パスポート[pasupooto] が[ga] 必要[hitsuyou] です[desu] 。",
+"ex": "パスポート[pasupooto] が[ga] 必要[hitsuyou|ひつよう] です[desu] 。",
 "exEn": "A passport is required."
 },
 {
@@ -1283,7 +1283,7 @@
 "reading": "ざんねん",
 "romaji": "zannen",
 "meaning": "unfortunate, a pity",
-"ex": "来られなくて[korarenakute] 残念[zannen] です[desu] 。",
+"ex": "来られなくて[korarenakute|こられなくて] 残念[zannen|ざんねん] です[desu] 。",
 "exEn": "It's a shame you can't come."
 },
 {
@@ -1294,7 +1294,7 @@
 "reading": "とくに",
 "romaji": "tokuni",
 "meaning": "especially",
-"ex": "特に[tokuni] 問題[mondai] は[wa] ありません[arimasen] 。",
+"ex": "特に[tokuni|とくに] 問題[mondai|もんだい] は[wa] ありません[arimasen] 。",
 "exEn": "There's no particular problem."
 },
 {
@@ -1305,7 +1305,7 @@
 "reading": "ふくしゅう",
 "romaji": "fukushuu",
 "meaning": "review (study)",
-"ex": "寝る[neru] 前[mae] に[ni] 復習します[fukushuu shimasu] 。",
+"ex": "寝る[neru|ねる] 前[mae|まえ] に[ni] 復習します[fukushuu shimasu|ふくしゅうします] 。",
 "exEn": "I review before going to bed."
 },
 {
@@ -1316,7 +1316,7 @@
 "reading": "いみ",
 "romaji": "imi",
 "meaning": "meaning",
-"ex": "この[kono] 言葉[kotoba] の[no] 意味[imi] は[wa] 何[nan] です[desu] か[ka] 。",
+"ex": "この[kono] 言葉[kotoba|ことば] の[no] 意味[imi|いみ] は[wa] 何[nan|なん] です[desu] か[ka] 。",
 "exEn": "What does this word mean?"
 },
 {
@@ -1327,7 +1327,7 @@
 "reading": "どりょく",
 "romaji": "doryoku",
 "meaning": "effort",
-"ex": "努力[doryoku] は[wa] 必ず[kanarazu] 報われる[mukuwareru] 。",
+"ex": "努力[doryoku|どりょく] は[wa] 必ず[kanarazu|かならず] 報われる[mukuwareru|むくわれる] 。",
 "exEn": "Effort always pays off."
 },
 {
@@ -1338,7 +1338,7 @@
 "reading": "じょうきょう",
 "romaji": "joukyou",
 "meaning": "situation",
-"ex": "今[ima] の[no] 状況[joukyou] を[o] 教えて[oshiete] ください[kudasai] 。",
+"ex": "今[ima|いま] の[no] 状況[joukyou|じょうきょう] を[o] 教えて[oshiete|おしえて] ください[kudasai] 。",
 "exEn": "Please tell me the current situation."
 },
 {
@@ -1349,7 +1349,7 @@
 "reading": "かくにん",
 "romaji": "kakunin",
 "meaning": "confirmation, check",
-"ex": "メール[meeru] を[o] 確認して[kakunin shite] ください[kudasai] 。",
+"ex": "メール[meeru] を[o] 確認して[kakunin shite|かくにんして] ください[kudasai] 。",
 "exEn": "Please check your email."
 },
 {
@@ -1360,7 +1360,7 @@
 "reading": "えいきょう",
 "romaji": "eikyou",
 "meaning": "influence, effect",
-"ex": "台風[taifuu] の[no] 影響[eikyou] で[de] 電車[densha] が[ga] 止まった[tomatta] 。",
+"ex": "台風[taifuu|たいふう] の[no] 影響[eikyou|えいきょう] で[de] 電車[densha|でんしゃ] が[ga] 止まった[tomatta|とまった] 。",
 "exEn": "The trains stopped because of the typhoon."
 },
 {
@@ -1371,7 +1371,7 @@
 "reading": "がまん",
 "romaji": "gaman",
 "meaning": "patience, endurance",
-"ex": "もう[mou] 我慢[gaman] できない[dekinai] 。",
+"ex": "もう[mou] 我慢[gaman|がまん] できない[dekinai] 。",
 "exEn": "I can't take it anymore."
 },
 {
@@ -1382,7 +1382,7 @@
 "reading": "とくい",
 "romaji": "tokui",
 "meaning": "good at, strong point",
-"ex": "彼女[kanojo] は[wa] 数学[suugaku] が[ga] 得意[tokui] だ[da] 。",
+"ex": "彼女[kanojo|かのじょ] は[wa] 数学[suugaku|すうがく] が[ga] 得意[tokui|とくい] だ[da] 。",
 "exEn": "She's good at math."
 },
 {
@@ -1393,7 +1393,7 @@
 "reading": "ふだん",
 "romaji": "fudan",
 "meaning": "usually, ordinarily",
-"ex": "普段[fudan] は[wa] 自転車[jitensha] で[de] 通勤しています[tsuukin shiteimasu] 。",
+"ex": "普段[fudan|ふだん] は[wa] 自転車[jitensha|じてんしゃ] で[de] 通勤しています[tsuukin shiteimasu|つうきんしています] 。",
 "exEn": "I usually commute by bike."
 },
 {
@@ -1404,7 +1404,7 @@
 "reading": "かんしゃ",
 "romaji": "kansha",
 "meaning": "gratitude",
-"ex": "皆さん[minasan] に[ni] 感謝しています[kansha shiteimasu] 。",
+"ex": "皆さん[minasan|みなさん] に[ni] 感謝しています[kansha shiteimasu|かんしゃしています] 。",
 "exEn": "I'm grateful to everyone."
 },
 {
@@ -1415,7 +1415,7 @@
 "reading": "まよう",
 "romaji": "mayou",
 "meaning": "get lost, hesitate",
-"ex": "道[michi] に[ni] 迷って[mayotte] しまった[shimatta] 。",
+"ex": "道[michi|みち] に[ni] 迷って[mayotte|まよって] しまった[shimatta] 。",
 "exEn": "I got lost."
 },
 {
@@ -1426,7 +1426,7 @@
 "reading": "ぐうぜん",
 "romaji": "guuzen",
 "meaning": "coincidence, by chance",
-"ex": "駅[eki] で[de] 偶然[guuzen] 先生[sensei] に[ni] 会った[atta] 。",
+"ex": "駅[eki|えき] で[de] 偶然[guuzen|ぐうぜん] 先生[sensei|せんせい] に[ni] 会った[atta|あった] 。",
 "exEn": "I ran into my teacher at the station by chance."
 },
 {
@@ -1437,7 +1437,7 @@
 "reading": "はあく",
 "romaji": "haaku",
 "meaning": "grasp, understanding",
-"ex": "状況[joukyou] を[o] 把握する[haaku suru] 必要[hitsuyou] が[ga] ある[aru] 。",
+"ex": "状況[joukyou|じょうきょう] を[o] 把握する[haaku suru|はあくする] 必要[hitsuyou|ひつよう] が[ga] ある[aru] 。",
 "exEn": "We need to grasp the situation."
 },
 {
@@ -1448,7 +1448,7 @@
 "reading": "だきょう",
 "romaji": "dakyou",
 "meaning": "compromise",
-"ex": "品質[hinshitsu] に[ni] 妥協[dakyou] は[wa] しない[shinai] 。",
+"ex": "品質[hinshitsu|ひんしつ] に[ni] 妥協[dakyou|だきょう] は[wa] しない[shinai] 。",
 "exEn": "We don't compromise on quality."
 },
 {
@@ -1459,7 +1459,7 @@
 "reading": "きちょう",
 "romaji": "kichou",
 "meaning": "precious, valuable",
-"ex": "貴重な[kichouna] 経験[keiken] に[ni] なりました[narimashita] 。",
+"ex": "貴重な[kichouna|きちょうな] 経験[keiken|けいけん] に[ni] なりました[narimashita] 。",
 "exEn": "It was a valuable experience."
 },
 {
@@ -1470,7 +1470,7 @@
 "reading": "あいまい",
 "romaji": "aimai",
 "meaning": "vague, ambiguous",
-"ex": "彼[kare] の[no] 返事[henji] は[wa] 曖昧[aimai] だった[datta] 。",
+"ex": "彼[kare|かれ] の[no] 返事[henji|へんじ] は[wa] 曖昧[aimai|あいまい] だった[datta] 。",
 "exEn": "His answer was vague."
 },
 {
@@ -1481,7 +1481,7 @@
 "reading": "いじ",
 "romaji": "iji",
 "meaning": "maintenance, upkeep",
-"ex": "健康[kenkou] を[o] 維持する[iji suru] の[no] は[wa] 大切[taisetsu] だ[da] 。",
+"ex": "健康[kenkou|けんこう] を[o] 維持する[iji suru|いじする] の[no] は[wa] 大切[taisetsu|たいせつ] だ[da] 。",
 "exEn": "Staying healthy is important."
 },
 {
@@ -1492,7 +1492,7 @@
 "reading": "さくじょ",
 "romaji": "sakujo",
 "meaning": "deletion",
-"ex": "古い[furui] ファイル[fairu] を[o] 削除しました[sakujo shimashita] 。",
+"ex": "古い[furui|ふるい] ファイル[fairu] を[o] 削除しました[sakujo shimashita|さくじょしました] 。",
 "exEn": "I deleted the old files."
 },
 {
@@ -1503,7 +1503,7 @@
 "reading": "かかえる",
 "romaji": "kakaeru",
 "meaning": "hold, carry (burdens)",
-"ex": "多く[ooku] の[no] 問題[mondai] を[o] 抱えている[kakaeteiru] 。",
+"ex": "多く[ooku|おおく] の[no] 問題[mondai|もんだい] を[o] 抱えている[kakaeteiru|かかえている] 。",
 "exEn": "They have a lot of problems on their hands."
 },
 {
@@ -1514,7 +1514,7 @@
 "reading": "けいぞく",
 "romaji": "keizoku",
 "meaning": "continuation",
-"ex": "継続[keizoku] は[wa] 力[chikara] なり[nari] 。",
+"ex": "継続[keizoku|けいぞく] は[wa] 力[chikara|ちから] なり[nari] 。",
 "exEn": "Persistence is power."
 },
 {
@@ -1525,7 +1525,7 @@
 "reading": "いちじるしい",
 "romaji": "ichijirushii",
 "meaning": "remarkable, striking",
-"ex": "技術[gijutsu] の[no] 進歩[shinpo] が[ga] 著しい[ichijirushii] 。",
+"ex": "技術[gijutsu|ぎじゅつ] の[no] 進歩[shinpo|しんぽ] が[ga] 著しい[ichijirushii|いちじるしい] 。",
 "exEn": "Technological progress is remarkable."
 },
 {
@@ -1536,7 +1536,7 @@
 "reading": "はんい",
 "romaji": "han'i",
 "meaning": "range, scope",
-"ex": "試験[shiken] の[no] 範囲[han'i] を[o] 確認した[kakunin shita] 。",
+"ex": "試験[shiken|しけん] の[no] 範囲[han'i|はんい] を[o] 確認した[kakunin shita|かくにんした] 。",
 "exEn": "I checked what the exam covers."
 },
 {
@@ -1547,7 +1547,7 @@
 "reading": "けねん",
 "romaji": "kenen",
 "meaning": "concern, worry",
-"ex": "専門家[senmonka] は[wa] 景気[keiki] の[no] 悪化[akka] を[o] 懸念している[kenen shiteiru] 。",
+"ex": "専門家[senmonka|せんもんか] は[wa] 景気[keiki|けいき] の[no] 悪化[akka|あっか] を[o] 懸念している[kenen shiteiru|けねんしている] 。",
 "exEn": "Experts are concerned about the economy worsening."
 },
 {
@@ -1558,7 +1558,7 @@
 "reading": "くつがえす",
 "romaji": "kutsugaesu",
 "meaning": "overturn, overthrow",
-"ex": "判決[hanketsu] が[ga] 覆された[kutsugaesareta] 。",
+"ex": "判決[hanketsu|はんけつ] が[ga] 覆された[kutsugaesareta|くつがえされた] 。",
 "exEn": "The ruling was overturned."
 },
 {
@@ -1569,7 +1569,7 @@
 "reading": "ないがしろ",
 "romaji": "naigashiro",
 "meaning": "neglect, disregard",
-"ex": "家族[kazoku] を[o] 蔑ろに[naigashiro ni] して[shite] は[wa] いけない[ikenai] 。",
+"ex": "家族[kazoku|かぞく] を[o] 蔑ろに[naigashiro ni|ないがしろに] して[shite] は[wa] いけない[ikenai] 。",
 "exEn": "You mustn't neglect your family."
 },
 {
@@ -1580,7 +1580,7 @@
 "reading": "いさぎよい",
 "romaji": "isagiyoi",
 "meaning": "graceful, gallant (in accepting)",
-"ex": "潔く[isagiyoku] 負け[make] を[o] 認めた[mitometa] 。",
+"ex": "潔く[isagiyoku|いさぎよく] 負け[make|まけ] を[o] 認めた[mitometa|みとめた] 。",
 "exEn": "They gracefully admitted defeat."
 },
 {
@@ -1591,7 +1591,7 @@
 "reading": "もくろむ",
 "romaji": "mokuromu",
 "meaning": "plan, scheme",
-"ex": "彼[kare] は[wa] 何か[nanika] を[o] 目論んでいる[mokurondeiru] 。",
+"ex": "彼[kare|かれ] は[wa] 何か[nanika|なにか] を[o] 目論んでいる[mokurondeiru|もくろんでいる] 。",
 "exEn": "He's scheming something."
 },
 {
@@ -1602,7 +1602,7 @@
 "reading": "とどこおる",
 "romaji": "todokooru",
 "meaning": "stagnate, fall behind",
-"ex": "仕事[shigoto] が[ga] 滞っている[todokootteiru] 。",
+"ex": "仕事[shigoto|しごと] が[ga] 滞っている[todokootteiru|とどこおっている] 。",
 "exEn": "Work has fallen behind."
 },
 {
@@ -1613,7 +1613,7 @@
 "reading": "あっせん",
 "romaji": "assen",
 "meaning": "mediation, placement",
-"ex": "学校[gakkou] が[ga] 就職[shuushoku] を[o] 斡旋して[assen shite] くれた[kureta] 。",
+"ex": "学校[gakkou|がっこう] が[ga] 就職[shuushoku|しゅうしょく] を[o] 斡旋して[assen shite|あっせんして] くれた[kureta] 。",
 "exEn": "The school helped place me in a job."
 },
 {
@@ -1624,7 +1624,7 @@
 "reading": "にょじつ",
 "romaji": "nyojitsu",
 "meaning": "faithfully, vividly",
-"ex": "数字[suuji] が[ga] 現状[genjou] を[o] 如実に[nyojitsu ni] 示している[shimeshiteiru] 。",
+"ex": "数字[suuji|すうじ] が[ga] 現状[genjou|げんじょう] を[o] 如実に[nyojitsu ni|にょじつに] 示している[shimeshiteiru|しめしている] 。",
 "exEn": "The numbers clearly show the current state."
 },
 {
@@ -1635,7 +1635,7 @@
 "reading": "いただきます",
 "romaji": "itadakimasu",
 "meaning": "Let's eat (said before a meal)",
-"ex": "手[te] を[o] 合わせて[awasete] 「 いただきます[itadakimasu] 」 と[to] 言った[itta] 。",
+"ex": "手[te|て] を[o] 合わせて[awasete|あわせて] 「 いただきます[itadakimasu] 」 と[to] 言った[itta|いった] 。",
 "exEn": "I put my hands together and said \"itadakimasu\"."
 },
 {
@@ -1646,7 +1646,7 @@
 "reading": "よろしくおねがいします",
 "romaji": "yoroshiku onegaishimasu",
 "meaning": "Nice to meet you / I'm in your care",
-"ex": "初めまして[hajimemashite] 、 よろしく[yoroshiku] お願いします[onegaishimasu] 。",
+"ex": "初めまして[hajimemashite|はじめまして] 、 よろしく[yoroshiku] お願いします[onegaishimasu|おねがいします] 。",
 "exEn": "Nice to meet you, I look forward to working with you."
 },
 {
@@ -1657,7 +1657,7 @@
 "reading": "おつかれさまです",
 "romaji": "otsukaresama desu",
 "meaning": "Thanks for your hard work",
-"ex": "今日[kyou] も[mo] お疲れ様でした[otsukaresama deshita] 。",
+"ex": "今日[kyou|きょう] も[mo] お疲れ様でした[otsukaresama deshita|おつかれさまでした] 。",
 "exEn": "Thanks for your hard work today too."
 },
 {
@@ -1668,7 +1668,7 @@
 "reading": "すみません",
 "romaji": "sumimasen",
 "meaning": "Excuse me / I'm sorry",
-"ex": "すみません[sumimasen] 、 お手洗い[otearai] は[wa] どこ[doko] です[desu] か[ka] 。",
+"ex": "すみません[sumimasen] 、 お手洗い[otearai|おてあらい] は[wa] どこ[doko] です[desu] か[ka] 。",
 "exEn": "Excuse me, where is the restroom?"
 },
 {
@@ -1679,7 +1679,7 @@
 "reading": "いくらですか",
 "romaji": "ikura desu ka",
 "meaning": "How much is it?",
-"ex": "この[kono] 傘[kasa] は[wa] いくら[ikura] です[desu] か[ka] 。",
+"ex": "この[kono] 傘[kasa|かさ] は[wa] いくら[ikura] です[desu] か[ka] 。",
 "exEn": "How much is this umbrella?"
 },
 {
@@ -1690,7 +1690,7 @@
 "reading": "だいじょうぶです",
 "romaji": "daijoubu desu",
 "meaning": "I'm fine / It's okay",
-"ex": "心配[shinpai] しないで[shinaide] 、 大丈夫[daijoubu] です[desu] よ[yo] 。",
+"ex": "心配[shinpai|しんぱい] しないで[shinaide] 、 大丈夫[daijoubu|だいじょうぶ] です[desu] よ[yo] 。",
 "exEn": "Don't worry, I'm fine."
 },
 {
@@ -1701,7 +1701,7 @@
 "reading": "おさきにしつれいします",
 "romaji": "osaki ni shitsurei shimasu",
 "meaning": "Excuse me for leaving first",
-"ex": "では[dewa] 、 お先に[osaki ni] 失礼します[shitsurei shimasu] 。",
+"ex": "では[dewa] 、 お先に[osaki ni|おさきに] 失礼します[shitsurei shimasu|しつれいします] 。",
 "exEn": "Well then, I'll be heading out first."
 },
 {
@@ -1712,7 +1712,7 @@
 "reading": "ちょっとまってください",
 "romaji": "chotto matte kudasai",
 "meaning": "Wait a moment, please",
-"ex": "ちょっと[chotto] 待って[matte] ください[kudasai] 、 すぐ[sugu] 行きます[ikimasu] 。",
+"ex": "ちょっと[chotto] 待って[matte|まって] ください[kudasai] 、 すぐ[sugu] 行きます[ikimasu|いきます] 。",
 "exEn": "Wait a moment, I'll be right there."
 },
 {
@@ -1723,7 +1723,7 @@
 "reading": "いってきます",
 "romaji": "ittekimasu",
 "meaning": "I'm off! (leaving home)",
-"ex": "「 行ってきます[ittekimasu] 」 「 行ってらっしゃい[itterasshai] 」 。",
+"ex": "「 行ってきます[ittekimasu|いってきます] 」 「 行ってらっしゃい[itterasshai|いってらっしゃい] 」 。",
 "exEn": "\"I'm off!\" \"See you later!\""
 },
 {
@@ -1734,7 +1734,7 @@
 "reading": "おかえりなさい",
 "romaji": "okaerinasai",
 "meaning": "Welcome home",
-"ex": "おかえりなさい[okaerinasai] 、 今日[kyou] は[wa] どう[dou] だった[datta] ？",
+"ex": "おかえりなさい[okaerinasai] 、 今日[kyou|きょう] は[wa] どう[dou] だった[datta] ？",
 "exEn": "Welcome home, how was today?"
 },
 {
@@ -1745,7 +1745,7 @@
 "reading": "きをつけて",
 "romaji": "ki o tsukete",
 "meaning": "Take care / Be careful",
-"ex": "雪[yuki] だ[da] から[kara] 、 気をつけて[ki o tsukete] 帰って[kaette] ね[ne] 。",
+"ex": "雪[yuki|ゆき] だ[da] から[kara] 、 気をつけて[ki o tsukete|きおつけて] 帰って[kaette|かえって] ね[ne] 。",
 "exEn": "It's snowing, so be careful going home."
 },
 {
@@ -1756,7 +1756,7 @@
 "reading": "おじゃまします",
 "romaji": "ojama shimasu",
 "meaning": "Sorry to intrude (entering a home)",
-"ex": "「 お邪魔します[ojama shimasu] 」 と[to] 言って[itte] 部屋[heya] に[ni] 入った[haitta] 。",
+"ex": "「 お邪魔します[ojama shimasu|おじゃまします] 」 と[to] 言って[itte|いって] 部屋[heya|へや] に[ni] 入った[haitta|はいった] 。",
 "exEn": "I said \"ojama shimasu\" and came into the room."
 },
 {
@@ -1767,7 +1767,7 @@
 "reading": "しかたがない",
 "romaji": "shikata ga nai",
 "meaning": "It can't be helped",
-"ex": "雨[ame] なら[nara] 仕方がない[shikata ga nai] ね[ne] 。",
+"ex": "雨[ame|あめ] なら[nara] 仕方がない[shikata ga nai|しかたがない] ね[ne] 。",
 "exEn": "If it rains, it can't be helped."
 },
 {
@@ -1778,7 +1778,7 @@
 "reading": "たのしみにしています",
 "romaji": "tanoshimi ni shiteimasu",
 "meaning": "I'm looking forward to it",
-"ex": "来週[raishuu] の[no] 旅行[ryokou] を[o] 楽しみにしています[tanoshimi ni shiteimasu] 。",
+"ex": "来週[raishuu|らいしゅう] の[no] 旅行[ryokou|りょこう] を[o] 楽しみにしています[tanoshimi ni shiteimasu|たのしみにしています] 。",
 "exEn": "I'm looking forward to next week's trip."
 },
 {
@@ -1789,7 +1789,7 @@
 "reading": "どういういみですか",
 "romaji": "dou iu imi desu ka",
 "meaning": "What does it mean?",
-"ex": "この[kono] 言葉[kotoba] は[wa] どういう[dou iu] 意味[imi] です[desu] か[ka] 。",
+"ex": "この[kono] 言葉[kotoba|ことば] は[wa] どういう[dou iu] 意味[imi|いみ] です[desu] か[ka] 。",
 "exEn": "What does this word mean?"
 },
 {
@@ -1800,7 +1800,7 @@
 "reading": "おだいじに",
 "romaji": "odaiji ni",
 "meaning": "Get well soon / Take care",
-"ex": "風邪[kaze] です[desu] か[ka] 。 お大事に[odaiji ni] 。",
+"ex": "風邪[kaze|かぜ] です[desu] か[ka] 。 お大事に[odaiji ni|おだいじに] 。",
 "exEn": "You have a cold? Get well soon."
 },
 {
@@ -1811,7 +1811,7 @@
 "reading": "てつだいましょうか",
 "romaji": "tetsudaimashou ka",
 "meaning": "Shall I help?",
-"ex": "荷物[nimotsu] 、 手伝いましょう[tetsudaimashou] か[ka] 。",
+"ex": "荷物[nimotsu|にもつ] 、 手伝いましょう[tetsudaimashou|てつだいましょう] か[ka] 。",
 "exEn": "Shall I help with your bags?"
 },
 {
@@ -1822,7 +1822,7 @@
 "reading": "もういちどおねがいします",
 "romaji": "mou ichido onegaishimasu",
 "meaning": "Once more, please",
-"ex": "すみません[sumimasen] 、 もう一度[mou ichido] お願いします[onegaishimasu] 。",
+"ex": "すみません[sumimasen] 、 もう一度[mou ichido|もういちど] お願いします[onegaishimasu|おねがいします] 。",
 "exEn": "Sorry, once more please."
 },
 {
@@ -1833,7 +1833,7 @@
 "reading": "せっかくだから",
 "romaji": "sekkaku dakara",
 "meaning": "Since we have the chance",
-"ex": "せっかく[sekkaku] 京都[kyouto] に[ni] 来た[kita] んだ[n da] から[kara] 、 お寺[otera] を[o] 見よう[miyou] 。",
+"ex": "せっかく[sekkaku] 京都[kyouto|きょうと] に[ni] 来た[kita|きた] んだ[n da] から[kara] 、 お寺[otera|おてら] を[o] 見よう[miyou|みよう] 。",
 "exEn": "Since we came all the way to Kyoto, let's see the temples."
 },
 {
@@ -1844,7 +1844,7 @@
 "reading": "さすがですね",
 "romaji": "sasuga desu ne",
 "meaning": "As expected of you!",
-"ex": "一回[ikkai] で[de] 合格[goukaku] する[suru] なんて[nante] 、 さすが[sasuga] です[desu] ね[ne] 。",
+"ex": "一回[ikkai|いっかい] で[de] 合格[goukaku|ごうかく] する[suru] なんて[nante] 、 さすが[sasuga] です[desu] ね[ne] 。",
 "exEn": "Passing on the first try — that's you all over!"
 },
 {
@@ -1855,7 +1855,7 @@
 "reading": "とりあえず",
 "romaji": "toriaezu",
 "meaning": "For now / To start with",
-"ex": "とりあえず[toriaezu] 、 ビール[biiru] を[o] 二つ[futatsu] ください[kudasai] 。",
+"ex": "とりあえず[toriaezu] 、 ビール[biiru] を[o] 二つ[futatsu|ふたつ] ください[kudasai] 。",
 "exEn": "Two beers to start with, please."
 },
 {
@@ -1866,7 +1866,7 @@
 "reading": "めいわくをかける",
 "romaji": "meiwaku o kakeru",
 "meaning": "To cause someone trouble",
-"ex": "ご迷惑[gomeiwaku] を[o] おかけして[okakeshite] すみません[sumimasen] 。",
+"ex": "ご迷惑[gomeiwaku|ごめいわく] を[o] おかけして[okakeshite] すみません[sumimasen] 。",
 "exEn": "I'm sorry for the trouble."
 },
 {
@@ -1877,7 +1877,7 @@
 "reading": "ねんのため",
 "romaji": "nen no tame",
 "meaning": "Just in case",
-"ex": "念のため[nen no tame] 傘[kasa] を[o] 持って[motte] 行こう[ikou] 。",
+"ex": "念のため[nen no tame|ねんのため] 傘[kasa|かさ] を[o] 持って[motte|もって] 行こう[ikou|いこう] 。",
 "exEn": "Let's take an umbrella just in case."
 },
 {
@@ -1888,7 +1888,7 @@
 "reading": "きにしないで",
 "romaji": "ki ni shinaide",
 "meaning": "Don't worry about it",
-"ex": "遅れても[okuretemo] 気にしないで[ki ni shinaide] ね[ne] 。",
+"ex": "遅れても[okuretemo|おくれても] 気にしないで[ki ni shinaide|きにしないで] ね[ne] 。",
 "exEn": "Don't worry if you're late."
 },
 {
@@ -1899,7 +1899,7 @@
 "reading": "おことばにあまえて",
 "romaji": "okotoba ni amaete",
 "meaning": "Taking you up on your kind offer",
-"ex": "では[dewa] 、 お言葉に[okotoba ni] 甘えて[amaete] 。",
+"ex": "では[dewa] 、 お言葉に[okotoba ni|おことばに] 甘えて[amaete|あまえて] 。",
 "exEn": "Then I'll gladly accept your offer."
 },
 {
@@ -1910,7 +1910,7 @@
 "reading": "いいかげんにして",
 "romaji": "iikagen ni shite",
 "meaning": "Knock it off / That's enough",
-"ex": "もう[mou] いい加減に[iikagen ni] して[shite] ！",
+"ex": "もう[mou] いい加減に[iikagen ni|いいかげんに] して[shite] ！",
 "exEn": "That's enough already!"
 },
 {
@@ -1921,7 +1921,7 @@
 "reading": "ふにおちない",
 "romaji": "fu ni ochinai",
 "meaning": "Doesn't sit right / Unconvincing",
-"ex": "彼[kare] の[no] 説明[setsumei] は[wa] どうも[doumo] 腑に落ちない[fu ni ochinai] 。",
+"ex": "彼[kare|かれ] の[no] 説明[setsumei|せつめい] は[wa] どうも[doumo] 腑に落ちない[fu ni ochinai|ふにおちない] 。",
 "exEn": "His explanation somehow doesn't sit right."
 },
 {
@@ -1932,7 +1932,7 @@
 "reading": "いうまでもない",
 "romaji": "iu made mo nai",
 "meaning": "It goes without saying",
-"ex": "健康[kenkou] が[ga] 大切[taisetsu] な[na] の[no] は[wa] 言うまでもない[iu made mo nai] 。",
+"ex": "健康[kenkou|けんこう] が[ga] 大切[taisetsu|たいせつ] な[na] の[no] は[wa] 言うまでもない[iu made mo nai|いうまでもない] 。",
 "exEn": "It goes without saying that health is important."
 },
 {
@@ -1943,7 +1943,7 @@
 "reading": "てまがかかる",
 "romaji": "tema ga kakaru",
 "meaning": "To take a lot of work",
-"ex": "この[kono] 料理[ryouri] は[wa] 手間がかかる[tema ga kakaru] 。",
+"ex": "この[kono] 料理[ryouri|りょうり] は[wa] 手間がかかる[tema ga kakaru|てまがかかる] 。",
 "exEn": "This dish takes a lot of work."
 },
 {
@@ -1954,7 +1954,7 @@
 "reading": "めをとおす",
 "romaji": "me o toosu",
 "meaning": "To look over / skim",
-"ex": "会議[kaigi] の[no] 前[mae] に[ni] 資料[shiryou] に[ni] 目を通して[me o tooshite] ください[kudasai] 。",
+"ex": "会議[kaigi|かいぎ] の[no] 前[mae|まえ] に[ni] 資料[shiryou|しりょう] に[ni] 目を通して[me o tooshite|めおとおして] ください[kudasai] 。",
 "exEn": "Please look over the materials before the meeting."
 },
 {
@@ -1965,7 +1965,7 @@
 "reading": "あたまがあがらない",
 "romaji": "atama ga agaranai",
 "meaning": "To be deeply indebted to someone",
-"ex": "母[haha] に[ni] は[wa] 頭が上がらない[atama ga agaranai] 。",
+"ex": "母[haha|はは] に[ni] は[wa] 頭が上がらない[atama ga agaranai|あたまがあがらない] 。",
 "exEn": "I owe my mother more than I can repay."
 },
 {
@@ -1976,7 +1976,7 @@
 "reading": "くちがかるい",
 "romaji": "kuchi ga karui",
 "meaning": "Can't keep a secret",
-"ex": "彼[kare] は[wa] 口が軽い[kuchi ga karui] から[kara] 、 言わない[iwanai] ほう[hou] が[ga] いい[ii] 。",
+"ex": "彼[kare|かれ] は[wa] 口が軽い[kuchi ga karui|くちがかるい] から[kara] 、 言わない[iwanai|いわない] ほう[hou] が[ga] いい[ii] 。",
 "exEn": "He can't keep a secret, so better not tell him."
 },
 {
@@ -1987,7 +1987,7 @@
 "reading": "いっせきにちょう",
 "romaji": "isseki nichou",
 "meaning": "Two birds with one stone",
-"ex": "散歩[sanpo] は[wa] 運動[undou] にも[nimo] 気分転換[kibuntenkan] にも[nimo] なって[natte] 一石二鳥[isseki nichou] だ[da] 。",
+"ex": "散歩[sanpo|さんぽ] は[wa] 運動[undou|うんどう] にも[nimo] 気分転換[kibuntenkan|きぶんてんかん] にも[nimo] なって[natte] 一石二鳥[isseki nichou|いっせきにちょう] だ[da] 。",
 "exEn": "Walking is exercise and a change of mood — two birds with one stone."
 },
 {
@@ -1998,7 +1998,7 @@
 "reading": "ねこのてもかりたい",
 "romaji": "neko no te mo karitai",
 "meaning": "So busy you'd take any help",
-"ex": "年末[nenmatsu] は[wa] 猫の手も借りたい[neko no te mo karitai] ほど[hodo] 忙しい[isogashii] 。",
+"ex": "年末[nenmatsu|ねんまつ] は[wa] 猫の手も借りたい[neko no te mo karitai|ねこのてもかりたい] ほど[hodo] 忙しい[isogashii|いそがしい] 。",
 "exEn": "The end of the year is so busy I'd take help from a cat."
 },
 {
@@ -2009,7 +2009,7 @@
 "reading": "あしもとをみる",
 "romaji": "ashimoto o miru",
 "meaning": "To exploit someone's weak position",
-"ex": "足元を見られて[ashimoto o mirarete] 高く[takaku] 売られた[urareta] 。",
+"ex": "足元を見られて[ashimoto o mirarete|あしもとおみられて] 高く[takaku|たかく] 売られた[urareta|うられた] 。",
 "exEn": "They saw I was desperate and overcharged me."
 },
 {
@@ -2020,7 +2020,7 @@
 "reading": "たなにあげる",
 "romaji": "tana ni ageru",
 "meaning": "To ignore one's own faults",
-"ex": "自分[jibun] の[no] こと[koto] は[wa] 棚に上げて[tana ni agete] 、 人[hito] を[o] 責める[semeru] 。",
+"ex": "自分[jibun|じぶん] の[no] こと[koto] は[wa] 棚に上げて[tana ni agete|たなにあげて] 、 人[hito|ひと] を[o] 責める[semeru|せめる] 。",
 "exEn": "They blame others while ignoring their own faults."
 },
 {
@@ -2031,7 +2031,7 @@
 "reading": "ななころびやおき",
 "romaji": "nanakorobi yaoki",
 "meaning": "Fall seven times, get up eight",
-"ex": "人生[jinsei] は[wa] 七転び八起き[nanakorobi yaoki] だ[da] 。",
+"ex": "人生[jinsei|じんせい] は[wa] 七転び八起き[nanakorobi yaoki|ななころびやおき] だ[da] 。",
 "exEn": "Life is falling seven times and getting up eight."
 },
 {
@@ -2042,7 +2042,7 @@
 "reading": "みずにながす",
 "romaji": "mizu ni nagasu",
 "meaning": "To let bygones be bygones",
-"ex": "昔[mukashi] の[no] こと[koto] は[wa] 水に流そう[mizu ni nagasou] 。",
+"ex": "昔[mukashi|むかし] の[no] こと[koto] は[wa] 水に流そう[mizu ni nagasou|みずにながそう] 。",
 "exEn": "Let's let bygones be bygones."
 }
 ]

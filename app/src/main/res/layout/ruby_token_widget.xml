@@ -6,16 +6,11 @@
     android:orientation="vertical"
     android:paddingEnd="4dp">
 
-    <TextView
-        android:id="@+id/token_surface"
+    <LinearLayout
+        android:id="@+id/token_segs"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:includeFontPadding="false"
-        android:shadowColor="#66000000"
-        android:shadowDy="1"
-        android:shadowRadius="6"
-        android:textColor="#FFFFFFFF"
-        android:textSize="16sp" />
+        android:orientation="horizontal" />
 
     <TextView
         android:id="@+id/token_romaji"
